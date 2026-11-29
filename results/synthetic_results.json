@@ -1,0 +1,400 @@
+[
+  {
+    "case_id": "SYN-A",
+    "remedy_type": "statutory_appeal",
+    "decision_deadline": {
+      "state": "CONDITIONAL_MODEL_BOUND",
+      "relative": "30 days from receipt",
+      "bounds": [
+        30,
+        30
+      ],
+      "trigger_may_never_occur": false
+    },
+    "time_convention": {
+      "unit": "integer_elapsed_days",
+      "computable": true,
+      "conditional": true,
+      "description": "Illustrative elapsed-day grid: day 0 is receipt/submission as specified; within d ends at day d, beyond d begins on day d+1. No calendar-date inference; commencement and implementing regulations assumed operative only where stated."
+    },
+    "unresolved": [],
+    "evidence_ids": [
+      "S-SYN-A"
+    ],
+    "possible_windows": [
+      [
+        31,
+        60
+      ]
+    ],
+    "guaranteed_windows": [
+      [
+        31,
+        60
+      ]
+    ],
+    "earliest_possible": 31,
+    "earliest_guaranteed": 31,
+    "last_date": {
+      "possible_end_bounds": [
+        60,
+        60
+      ],
+      "not_a_guaranteed_filing_limit": true
+    },
+    "limitation_state": "EXPRESS_WINDOW_CONDITIONAL_ON_TRIGGER",
+    "trace": [
+      {
+        "facts": {
+          "silent": true
+        },
+        "selected_rule": "deemed_refusal_appeal",
+        "possible": [
+          [
+            31,
+            60
+          ]
+        ],
+        "guaranteed": [
+          [
+            31,
+            60
+          ]
+        ]
+      }
+    ],
+    "label": "AVAILABLE",
+    "reason": "NECESSARY_IN_ENCODED_MODEL",
+    "expected": "AVAILABLE",
+    "matches_draft_expectation": true
+  },
+  {
+    "case_id": "SYN-B",
+    "remedy_type": "statutory_appeal",
+    "decision_deadline": {
+      "state": "CONDITIONAL_MODEL_BOUND",
+      "relative": "30 days from receipt",
+      "bounds": [
+        30,
+        30
+      ],
+      "trigger_may_never_occur": false
+    },
+    "time_convention": {
+      "unit": "integer_elapsed_days",
+      "computable": true,
+      "conditional": true,
+      "description": "Illustrative elapsed-day grid: day 0 is receipt/submission as specified; within d ends at day d, beyond d begins on day d+1. No calendar-date inference; commencement and implementing regulations assumed operative only where stated."
+    },
+    "unresolved": [],
+    "evidence_ids": [
+      "S-SYN-B"
+    ],
+    "possible_windows": null,
+    "guaranteed_windows": null,
+    "earliest_possible": null,
+    "earliest_guaranteed": null,
+    "last_date": null,
+    "limitation_state": "NOT_ESTABLISHED",
+    "trace": [],
+    "label": "NO_EXPRESS_REMEDY",
+    "reason": "NO_EXPRESS_TARGET_AUTHORIZATION_IN_REVIEWED_TEXT",
+    "expected": "NO_EXPRESS_REMEDY",
+    "matches_draft_expectation": true
+  },
+  {
+    "case_id": "SYN-C",
+    "remedy_type": "statutory_appeal",
+    "decision_deadline": {
+      "state": "NO_EXPRESS_DECISION_DEADLINE",
+      "relative": null,
+      "bounds": null
+    },
+    "time_convention": {
+      "unit": "integer_elapsed_days",
+      "computable": true,
+      "conditional": true,
+      "description": "Illustrative elapsed-day grid: day 0 is receipt/submission as specified; within d ends at day d, beyond d begins on day d+1. No calendar-date inference; commencement and implementing regulations assumed operative only where stated."
+    },
+    "unresolved": [],
+    "evidence_ids": [
+      "S-SYN-C"
+    ],
+    "possible_windows": [],
+    "guaranteed_windows": [],
+    "earliest_possible": null,
+    "earliest_guaranteed": null,
+    "last_date": null,
+    "limitation_state": "EXPRESS_WINDOW_CONDITIONAL_ON_TRIGGER",
+    "trace": [
+      {
+        "facts": {},
+        "selected_rule": "written_order",
+        "possible": [],
+        "guaranteed": []
+      }
+    ],
+    "label": "NOT_AVAILABLE",
+    "reason": "IMPOSSIBLE_IN_ENCODED_MODEL",
+    "expected": "NOT_AVAILABLE",
+    "matches_draft_expectation": true
+  },
+  {
+    "case_id": "SYN-D",
+    "remedy_type": "statutory_appeal",
+    "decision_deadline": {
+      "state": "CONDITIONAL_MODEL_BOUND",
+      "relative": "30 days from acknowledgement",
+      "bounds": [
+        30,
+        null
+      ],
+      "trigger_may_never_occur": true
+    },
+    "time_convention": {
+      "unit": "integer_elapsed_days",
+      "computable": true,
+      "conditional": true,
+      "description": "Illustrative elapsed-day grid: day 0 is receipt/submission as specified; within d ends at day d, beyond d begins on day d+1. No calendar-date inference; commencement and implementing regulations assumed operative only where stated."
+    },
+    "unresolved": [],
+    "evidence_ids": [
+      "S-SYN-D"
+    ],
+    "possible_windows": [
+      [
+        31,
+        null
+      ]
+    ],
+    "guaranteed_windows": [],
+    "earliest_possible": 31,
+    "earliest_guaranteed": null,
+    "last_date": null,
+    "limitation_state": "NO_EXPRESS_LIMIT_IN_ENCODED_ROUTE",
+    "trace": [
+      {
+        "facts": {},
+        "selected_rule": "expiry",
+        "possible": [
+          [
+            31,
+            null
+          ]
+        ],
+        "guaranteed": []
+      }
+    ],
+    "label": "INDETERMINATE",
+    "reason": "POSSIBLE_BUT_NOT_NECESSARY",
+    "expected": "INDETERMINATE",
+    "matches_draft_expectation": true
+  },
+  {
+    "case_id": "SYN-E",
+    "remedy_type": "statutory_appeal",
+    "decision_deadline": {
+      "state": "NO_EXPRESS_DECISION_DEADLINE",
+      "relative": null,
+      "bounds": null
+    },
+    "time_convention": {
+      "unit": "integer_elapsed_days",
+      "computable": true,
+      "conditional": true,
+      "description": "Illustrative elapsed-day grid: day 0 is receipt/submission as specified; within d ends at day d, beyond d begins on day d+1. No calendar-date inference; commencement and implementing regulations assumed operative only where stated."
+    },
+    "unresolved": [],
+    "evidence_ids": [
+      "S-SYN-E"
+    ],
+    "possible_windows": [
+      [
+        46,
+        null
+      ]
+    ],
+    "guaranteed_windows": [
+      [
+        46,
+        null
+      ]
+    ],
+    "earliest_possible": 46,
+    "earliest_guaranteed": 46,
+    "last_date": null,
+    "limitation_state": "NO_EXPRESS_LIMIT_IN_ENCODED_ROUTE",
+    "trace": [
+      {
+        "facts": {
+          "extended": true
+        },
+        "selected_rule": "extended",
+        "possible": [
+          [
+            46,
+            null
+          ]
+        ],
+        "guaranteed": [
+          [
+            46,
+            null
+          ]
+        ]
+      }
+    ],
+    "label": "NOT_AVAILABLE",
+    "reason": "IMPOSSIBLE_IN_ENCODED_MODEL",
+    "expected": "NOT_AVAILABLE",
+    "matches_draft_expectation": true
+  },
+  {
+    "case_id": "SYN-F",
+    "remedy_type": "statutory_appeal",
+    "decision_deadline": {
+      "state": "NO_EXPRESS_DECISION_DEADLINE",
+      "relative": null,
+      "bounds": null
+    },
+    "time_convention": {
+      "unit": "integer_elapsed_days",
+      "computable": true,
+      "conditional": true,
+      "description": "Illustrative elapsed-day grid: day 0 is receipt/submission as specified; within d ends at day d, beyond d begins on day d+1. No calendar-date inference; commencement and implementing regulations assumed operative only where stated."
+    },
+    "unresolved": [
+      "Missing duration and filing procedure"
+    ],
+    "evidence_ids": [
+      "S-SYN-F"
+    ],
+    "possible_windows": null,
+    "guaranteed_windows": null,
+    "earliest_possible": null,
+    "earliest_guaranteed": null,
+    "last_date": null,
+    "limitation_state": "NOT_ESTABLISHED",
+    "trace": [],
+    "label": "INDETERMINATE",
+    "reason": "MATERIAL_DEPENDENCY_OR_INCOMPLETE_COVERAGE",
+    "expected": "INDETERMINATE",
+    "matches_draft_expectation": true
+  },
+  {
+    "case_id": "SYN-G",
+    "remedy_type": "statutory_appeal",
+    "decision_deadline": {
+      "state": "CONDITIONAL_MODEL_BOUND",
+      "relative": "30 days from receipt",
+      "bounds": [
+        30,
+        30
+      ],
+      "trigger_may_never_occur": false
+    },
+    "time_convention": {
+      "unit": "integer_elapsed_days",
+      "computable": true,
+      "conditional": true,
+      "description": "Illustrative elapsed-day grid: day 0 is receipt/submission as specified; within d ends at day d, beyond d begins on day d+1. No calendar-date inference; commencement and implementing regulations assumed operative only where stated."
+    },
+    "unresolved": [],
+    "evidence_ids": [
+      "S-SYN-G"
+    ],
+    "possible_windows": null,
+    "guaranteed_windows": null,
+    "earliest_possible": null,
+    "earliest_guaranteed": null,
+    "last_date": null,
+    "limitation_state": "NOT_ESTABLISHED",
+    "trace": [],
+    "label": "NO_EXPRESS_REMEDY",
+    "reason": "NO_EXPRESS_TARGET_AUTHORIZATION_IN_REVIEWED_TEXT",
+    "expected": "NO_EXPRESS_REMEDY",
+    "matches_draft_expectation": true
+  },
+  {
+    "case_id": "SYN-H",
+    "remedy_type": "statutory_appeal",
+    "decision_deadline": {
+      "state": "NO_EXPRESS_DECISION_DEADLINE",
+      "relative": null,
+      "bounds": null
+    },
+    "time_convention": {
+      "unit": "integer_elapsed_days",
+      "computable": true,
+      "conditional": true,
+      "description": "Illustrative elapsed-day grid: day 0 is receipt/submission as specified; within d ends at day d, beyond d begins on day d+1. No calendar-date inference; commencement and implementing regulations assumed operative only where stated."
+    },
+    "unresolved": [],
+    "evidence_ids": [
+      "S-SYN-H"
+    ],
+    "possible_windows": [
+      [
+        31,
+        40
+      ],
+      [
+        46,
+        55
+      ]
+    ],
+    "guaranteed_windows": [],
+    "earliest_possible": 31,
+    "earliest_guaranteed": null,
+    "last_date": {
+      "possible_end_bounds": [
+        40,
+        55
+      ],
+      "not_a_guaranteed_filing_limit": true
+    },
+    "limitation_state": "EXPRESS_WINDOW_CONDITIONAL_ON_TRIGGER",
+    "trace": [
+      {
+        "facts": {
+          "extended": false
+        },
+        "selected_rule": "ordinary",
+        "possible": [
+          [
+            31,
+            40
+          ]
+        ],
+        "guaranteed": [
+          [
+            31,
+            40
+          ]
+        ]
+      },
+      {
+        "facts": {
+          "extended": true
+        },
+        "selected_rule": "extended",
+        "possible": [
+          [
+            46,
+            55
+          ]
+        ],
+        "guaranteed": [
+          [
+            46,
+            55
+          ]
+        ]
+      }
+    ],
+    "label": "INDETERMINATE",
+    "reason": "POSSIBLE_BUT_NOT_NECESSARY",
+    "expected": "INDETERMINATE",
+    "matches_draft_expectation": true
+  }
+]

@@ -1,0 +1,21 @@
+test_absent_order (test_solver.SolverTests.test_absent_order) ... ok
+test_ack_unbounded (test_solver.SolverTests.test_ack_unbounded) ... ok
+test_all_cases_schema_sources (test_solver.SolverTests.test_all_cases_schema_sources) ... ok
+test_all_draft_expectations (test_solver.SolverTests.test_all_draft_expectations) ... ok
+test_bad_time_convention (test_solver.SolverTests.test_bad_time_convention) ... ok
+test_boundary_and_limitation (test_solver.SolverTests.test_boundary_and_limitation) ... ok
+test_conflicting_priority_abstains (test_solver.SolverTests.test_conflicting_priority_abstains) ... ok
+test_corrupt_evidence_rejected (test_solver.SolverTests.test_corrupt_evidence_rejected) ... ok
+test_deadline_not_appeal (test_solver.SolverTests.test_deadline_not_appeal) ... ok
+test_disjoint (test_solver.SolverTests.test_disjoint) ... ok
+test_extension (test_solver.SolverTests.test_extension) ... ok
+test_food_60_61_90_91 (test_solver.SolverTests.test_food_60_61_90_91) ... ok
+test_interval_against_exhaustive (test_solver.SolverTests.test_interval_against_exhaustive) ... ok
+test_material_dependency (test_solver.SolverTests.test_material_dependency) ... ok
+test_no_labels_used_by_solver (test_solver.SolverTests.test_no_labels_used_by_solver) ... ok
+test_quarantine_rejected (test_solver.SolverTests.test_quarantine_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.048s
+
+OK

@@ -1,0 +1,45 @@
+Verified page extraction for 5 PDFs; PyMuPDF 1.26.7
+SOURCE AUDIT: 5 records; 2 quarantined
+REAL 10 cases {'NO_EXPRESS_REMEDY': 3, 'INDETERMINATE': 4, 'NOT_AVAILABLE': 1, 'AVAILABLE': 2} 10 match draft expectations
+  AIR-01     NO_EXPRESS_REMEDY    possible=None guaranteed=None
+  AIR-02     INDETERMINATE        possible=None guaranteed=None
+  PG-01      NO_EXPRESS_REMEDY    possible=None guaranteed=None
+  PG-02      INDETERMINATE        possible=None guaranteed=None
+  FOOD-01    NOT_AVAILABLE        possible=61 guaranteed=61
+  FOOD-02    AVAILABLE            possible=61 guaranteed=61
+  FOOD-03    AVAILABLE            possible=91 guaranteed=91
+  FOOD-04    NO_EXPRESS_REMEDY    possible=None guaranteed=None
+  FOOD-05    INDETERMINATE        possible=None guaranteed=None
+  FOOD-06    INDETERMINATE        possible=61 guaranteed=None
+SYNTHETIC 8 cases {'AVAILABLE': 1, 'NO_EXPRESS_REMEDY': 2, 'NOT_AVAILABLE': 2, 'INDETERMINATE': 3} 8 match draft expectations
+  SYN-A      AVAILABLE            possible=31 guaranteed=31
+  SYN-B      NO_EXPRESS_REMEDY    possible=None guaranteed=None
+  SYN-C      NOT_AVAILABLE        possible=None guaranteed=None
+  SYN-D      INDETERMINATE        possible=31 guaranteed=None
+  SYN-E      NOT_AVAILABLE        possible=46 guaranteed=46
+  SYN-F      INDETERMINATE        possible=None guaranteed=None
+  SYN-G      NO_EXPRESS_REMEDY    possible=None guaranteed=None
+  SYN-H      INDETERMINATE        possible=31 guaranteed=None
+test_absent_order (test_solver.SolverTests.test_absent_order) ... ok
+test_ack_unbounded (test_solver.SolverTests.test_ack_unbounded) ... ok
+test_all_cases_schema_sources (test_solver.SolverTests.test_all_cases_schema_sources) ... ok
+test_all_draft_expectations (test_solver.SolverTests.test_all_draft_expectations) ... ok
+test_bad_time_convention (test_solver.SolverTests.test_bad_time_convention) ... ok
+test_boundary_and_limitation (test_solver.SolverTests.test_boundary_and_limitation) ... ok
+test_conflicting_priority_abstains (test_solver.SolverTests.test_conflicting_priority_abstains) ... ok
+test_corrupt_evidence_rejected (test_solver.SolverTests.test_corrupt_evidence_rejected) ... ok
+test_deadline_not_appeal (test_solver.SolverTests.test_deadline_not_appeal) ... ok
+test_disjoint (test_solver.SolverTests.test_disjoint) ... ok
+test_extension (test_solver.SolverTests.test_extension) ... ok
+test_food_60_61_90_91 (test_solver.SolverTests.test_food_60_61_90_91) ... ok
+test_interval_against_exhaustive (test_solver.SolverTests.test_interval_against_exhaustive) ... ok
+test_material_dependency (test_solver.SolverTests.test_material_dependency) ... ok
+test_no_labels_used_by_solver (test_solver.SolverTests.test_no_labels_used_by_solver) ... ok
+test_quarantine_rejected (test_solver.SolverTests.test_quarantine_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.028s
+
+OK
+
+REVISE — feasibility only; no scaling authorization. Results written to results/.

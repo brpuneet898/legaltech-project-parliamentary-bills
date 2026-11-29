@@ -1,0 +1,506 @@
+[
+  {
+    "case_id": "AIR-01",
+    "remedy_type": "statutory_appeal",
+    "decision_deadline": {
+      "state": "NO_EXPRESS_DECISION_DEADLINE",
+      "relative": null,
+      "bounds": null
+    },
+    "time_convention": {
+      "unit": "integer_elapsed_days",
+      "computable": true,
+      "conditional": true,
+      "description": "Illustrative elapsed-day grid: day 0 is receipt/submission as specified; within d ends at day d, beyond d begins on day d+1. No calendar-date inference; commencement and implementing regulations assumed operative only where stated."
+    },
+    "unresolved": [
+      "Other legislation and future rules not evaluated; no claim about all remedies."
+    ],
+    "evidence_ids": [
+      "2015-1-468",
+      "2015-2-446",
+      "2015-2-809",
+      "2015-2-1072",
+      "2015-2-1450",
+      "2015-2-1611",
+      "2015-2-1919",
+      "2015-2-2063"
+    ],
+    "possible_windows": null,
+    "guaranteed_windows": null,
+    "earliest_possible": null,
+    "earliest_guaranteed": null,
+    "last_date": null,
+    "limitation_state": "NOT_ESTABLISHED",
+    "trace": [],
+    "label": "NO_EXPRESS_REMEDY",
+    "reason": "NO_EXPRESS_TARGET_AUTHORIZATION_IN_REVIEWED_TEXT",
+    "expected": "NO_EXPRESS_REMEDY",
+    "matches_draft_expectation": true
+  },
+  {
+    "case_id": "AIR-02",
+    "remedy_type": "compensation_claim_procedure",
+    "decision_deadline": {
+      "state": "NO_EXPRESS_DECISION_DEADLINE",
+      "relative": null,
+      "bounds": null
+    },
+    "time_convention": {
+      "unit": "integer_elapsed_days",
+      "computable": true,
+      "conditional": true,
+      "description": "Illustrative elapsed-day grid: day 0 is receipt/submission as specified; within d ends at day d, beyond d begins on day d+1. No calendar-date inference; commencement and implementing regulations assumed operative only where stated."
+    },
+    "unresolved": [
+      "Compensation rates and procedure not supplied; conjunction of conditions is not resolved beyond all-three-true scenario."
+    ],
+    "evidence_ids": [
+      "2015-2-446",
+      "2015-2-809",
+      "2015-2-1611",
+      "2015-2-1919"
+    ],
+    "possible_windows": null,
+    "guaranteed_windows": null,
+    "earliest_possible": null,
+    "earliest_guaranteed": null,
+    "last_date": null,
+    "limitation_state": "NOT_ESTABLISHED",
+    "trace": [],
+    "label": "INDETERMINATE",
+    "reason": "MATERIAL_DEPENDENCY_OR_INCOMPLETE_COVERAGE",
+    "expected": "INDETERMINATE",
+    "matches_draft_expectation": true
+  },
+  {
+    "case_id": "PG-01",
+    "remedy_type": "statutory_appeal",
+    "decision_deadline": {
+      "state": "NO_EXPRESS_DECISION_DEADLINE",
+      "relative": null,
+      "bounds": null
+    },
+    "time_convention": {
+      "unit": "integer_elapsed_days",
+      "computable": true,
+      "conditional": true,
+      "description": "Illustrative elapsed-day grid: day 0 is receipt/submission as specified; within d ends at day d, beyond d begins on day d+1. No calendar-date inference; commencement and implementing regulations assumed operative only where stated."
+    },
+    "unresolved": [
+      "Actual commencement and external law not assessed."
+    ],
+    "evidence_ids": [
+      "2019-1-516",
+      "2019-2-84",
+      "2019-2-501",
+      "2019-2-728",
+      "2019-2-1218",
+      "2019-2-1702",
+      "2019-2-1846"
+    ],
+    "possible_windows": null,
+    "guaranteed_windows": null,
+    "earliest_possible": null,
+    "earliest_guaranteed": null,
+    "last_date": null,
+    "limitation_state": "NOT_ESTABLISHED",
+    "trace": [],
+    "label": "NO_EXPRESS_REMEDY",
+    "reason": "NO_EXPRESS_TARGET_AUTHORIZATION_IN_REVIEWED_TEXT",
+    "expected": "NO_EXPRESS_REMEDY",
+    "matches_draft_expectation": true
+  },
+  {
+    "case_id": "PG-02",
+    "remedy_type": "training_request_procedure",
+    "decision_deadline": {
+      "state": "NO_EXPRESS_DECISION_DEADLINE",
+      "relative": null,
+      "bounds": null
+    },
+    "time_convention": {
+      "unit": "integer_elapsed_days",
+      "computable": true,
+      "conditional": true,
+      "description": "Illustrative elapsed-day grid: day 0 is receipt/submission as specified; within d ends at day d, beyond d begins on day d+1. No calendar-date inference; commencement and implementing regulations assumed operative only where stated."
+    },
+    "unresolved": [
+      "Prescribed manner and competent processing authority/deadline unavailable."
+    ],
+    "evidence_ids": [
+      "2019-1-516",
+      "2019-2-84",
+      "2019-2-375",
+      "2019-2-1589",
+      "2019-2-1702",
+      "2019-2-1846"
+    ],
+    "possible_windows": null,
+    "guaranteed_windows": null,
+    "earliest_possible": null,
+    "earliest_guaranteed": null,
+    "last_date": null,
+    "limitation_state": "NOT_ESTABLISHED",
+    "trace": [],
+    "label": "INDETERMINATE",
+    "reason": "MATERIAL_DEPENDENCY_OR_INCOMPLETE_COVERAGE",
+    "expected": "INDETERMINATE",
+    "matches_draft_expectation": true
+  },
+  {
+    "case_id": "FOOD-01",
+    "remedy_type": "automatic_escalation_state",
+    "decision_deadline": {
+      "state": "CONDITIONAL_MODEL_BOUND",
+      "relative": "within sixty days from receipt (proposed 23(7)(b)(iv))",
+      "bounds": [
+        60,
+        60
+      ],
+      "trigger_may_never_occur": false
+    },
+    "time_convention": {
+      "unit": "integer_elapsed_days",
+      "computable": true,
+      "conditional": true,
+      "description": "Illustrative elapsed-day grid: day 0 is receipt/submission as specified; within d ends at day d, beyond d begins on day d+1. No calendar-date inference; commencement and implementing regulations assumed operative only where stated."
+    },
+    "unresolved": [
+      "Actual commencement, implementation and exact civil calendar counting not verified; day grid only."
+    ],
+    "evidence_ids": [
+      "2026-1-465",
+      "2026-3-1456",
+      "2026-3-1669",
+      "2026-3-1890",
+      "2026-3-2128",
+      "2026-3-2352",
+      "2026-3-260"
+    ],
+    "possible_windows": [
+      [
+        61,
+        null
+      ]
+    ],
+    "guaranteed_windows": [
+      [
+        61,
+        null
+      ]
+    ],
+    "earliest_possible": 61,
+    "earliest_guaranteed": 61,
+    "last_date": null,
+    "limitation_state": "NO_EXPRESS_LIMIT_IN_ENCODED_ROUTE",
+    "trace": [
+      {
+        "facts": {
+          "qualifying_unresolved": true,
+          "implemented": true
+        },
+        "selected_rule": "escalation",
+        "possible": [
+          [
+            61,
+            null
+          ]
+        ],
+        "guaranteed": [
+          [
+            61,
+            null
+          ]
+        ]
+      }
+    ],
+    "label": "NOT_AVAILABLE",
+    "reason": "IMPOSSIBLE_IN_ENCODED_MODEL",
+    "expected": "NOT_AVAILABLE",
+    "matches_draft_expectation": true
+  },
+  {
+    "case_id": "FOOD-02",
+    "remedy_type": "automatic_escalation_state",
+    "decision_deadline": {
+      "state": "CONDITIONAL_MODEL_BOUND",
+      "relative": "within sixty days from receipt (proposed 23(7)(b)(iv))",
+      "bounds": [
+        60,
+        60
+      ],
+      "trigger_may_never_occur": false
+    },
+    "time_convention": {
+      "unit": "integer_elapsed_days",
+      "computable": true,
+      "conditional": true,
+      "description": "Illustrative elapsed-day grid: day 0 is receipt/submission as specified; within d ends at day d, beyond d begins on day d+1. No calendar-date inference; commencement and implementing regulations assumed operative only where stated."
+    },
+    "unresolved": [
+      "Actual commencement, implementation and exact civil calendar counting not verified; day grid only."
+    ],
+    "evidence_ids": [
+      "2026-1-465",
+      "2026-3-1456",
+      "2026-3-1669",
+      "2026-3-1890",
+      "2026-3-2128",
+      "2026-3-2352",
+      "2026-3-260"
+    ],
+    "possible_windows": [
+      [
+        61,
+        null
+      ]
+    ],
+    "guaranteed_windows": [
+      [
+        61,
+        null
+      ]
+    ],
+    "earliest_possible": 61,
+    "earliest_guaranteed": 61,
+    "last_date": null,
+    "limitation_state": "NO_EXPRESS_LIMIT_IN_ENCODED_ROUTE",
+    "trace": [
+      {
+        "facts": {
+          "qualifying_unresolved": true,
+          "implemented": true
+        },
+        "selected_rule": "escalation",
+        "possible": [
+          [
+            61,
+            null
+          ]
+        ],
+        "guaranteed": [
+          [
+            61,
+            null
+          ]
+        ]
+      }
+    ],
+    "label": "AVAILABLE",
+    "reason": "NECESSARY_IN_ENCODED_MODEL",
+    "expected": "AVAILABLE",
+    "matches_draft_expectation": true
+  },
+  {
+    "case_id": "FOOD-03",
+    "remedy_type": "supervisory_review_escalation",
+    "decision_deadline": {
+      "state": "CONDITIONAL_MODEL_BOUND",
+      "relative": "within sixty days from receipt (proposed 23(7)(b)(iv))",
+      "bounds": [
+        60,
+        60
+      ],
+      "trigger_may_never_occur": false
+    },
+    "time_convention": {
+      "unit": "integer_elapsed_days",
+      "computable": true,
+      "conditional": true,
+      "description": "Illustrative elapsed-day grid: day 0 is receipt/submission as specified; within d ends at day d, beyond d begins on day d+1. No calendar-date inference; commencement and implementing regulations assumed operative only where stated."
+    },
+    "unresolved": [
+      "Actual commencement, implementation and exact civil calendar counting not verified; day grid only."
+    ],
+    "evidence_ids": [
+      "2026-1-465",
+      "2026-3-1456",
+      "2026-3-1669",
+      "2026-3-1890",
+      "2026-3-2128",
+      "2026-3-2352",
+      "2026-3-260"
+    ],
+    "possible_windows": [
+      [
+        91,
+        null
+      ]
+    ],
+    "guaranteed_windows": [
+      [
+        91,
+        null
+      ]
+    ],
+    "earliest_possible": 91,
+    "earliest_guaranteed": 91,
+    "last_date": null,
+    "limitation_state": "NO_EXPRESS_LIMIT_IN_ENCODED_ROUTE",
+    "trace": [
+      {
+        "facts": {
+          "qualifying_unresolved": true,
+          "implemented": true
+        },
+        "selected_rule": "escalation",
+        "possible": [
+          [
+            91,
+            null
+          ]
+        ],
+        "guaranteed": [
+          [
+            91,
+            null
+          ]
+        ]
+      }
+    ],
+    "label": "AVAILABLE",
+    "reason": "NECESSARY_IN_ENCODED_MODEL",
+    "expected": "AVAILABLE",
+    "matches_draft_expectation": true
+  },
+  {
+    "case_id": "FOOD-04",
+    "remedy_type": "statutory_appeal",
+    "decision_deadline": {
+      "state": "CONDITIONAL_MODEL_BOUND",
+      "relative": "within sixty days from receipt (proposed 23(7)(b)(iv))",
+      "bounds": [
+        60,
+        60
+      ],
+      "trigger_may_never_occur": false
+    },
+    "time_convention": {
+      "unit": "integer_elapsed_days",
+      "computable": true,
+      "conditional": true,
+      "description": "Illustrative elapsed-day grid: day 0 is receipt/submission as specified; within d ends at day d, beyond d begins on day d+1. No calendar-date inference; commencement and implementing regulations assumed operative only where stated."
+    },
+    "unresolved": [
+      "Full principal Act and external remedies not evaluated."
+    ],
+    "evidence_ids": [
+      "2026-3-1456",
+      "2026-3-2128",
+      "2026-3-2352",
+      "2026-4-840"
+    ],
+    "possible_windows": null,
+    "guaranteed_windows": null,
+    "earliest_possible": null,
+    "earliest_guaranteed": null,
+    "last_date": null,
+    "limitation_state": "NOT_ESTABLISHED",
+    "trace": [],
+    "label": "NO_EXPRESS_REMEDY",
+    "reason": "NO_EXPRESS_TARGET_AUTHORIZATION_IN_REVIEWED_TEXT",
+    "expected": "NO_EXPRESS_REMEDY",
+    "matches_draft_expectation": true
+  },
+  {
+    "case_id": "FOOD-05",
+    "remedy_type": "advertising_complaint_escalation",
+    "decision_deadline": {
+      "state": "NO_EXPRESS_DECISION_DEADLINE",
+      "relative": null,
+      "bounds": null
+    },
+    "time_convention": {
+      "unit": "integer_elapsed_days",
+      "computable": true,
+      "conditional": true,
+      "description": "Illustrative elapsed-day grid: day 0 is receipt/submission as specified; within d ends at day d, beyond d begins on day d+1. No calendar-date inference; commencement and implementing regulations assumed operative only where stated."
+    },
+    "unresolved": [
+      "Section 24 regulations and principal Act unavailable; possible overlap needs facts."
+    ],
+    "evidence_ids": [
+      "2026-3-1456",
+      "2026-3-2128",
+      "2026-3-2352",
+      "2026-5-1763",
+      "2026-5-2322",
+      "2026-5-2856",
+      "2026-6-777"
+    ],
+    "possible_windows": null,
+    "guaranteed_windows": null,
+    "earliest_possible": null,
+    "earliest_guaranteed": null,
+    "last_date": null,
+    "limitation_state": "NOT_ESTABLISHED",
+    "trace": [],
+    "label": "INDETERMINATE",
+    "reason": "MATERIAL_DEPENDENCY_OR_INCOMPLETE_COVERAGE",
+    "expected": "INDETERMINATE",
+    "matches_draft_expectation": true
+  },
+  {
+    "case_id": "FOOD-06",
+    "remedy_type": "automatic_escalation_state",
+    "decision_deadline": {
+      "state": "CONDITIONAL_MODEL_BOUND",
+      "relative": "within sixty days from receipt (proposed 23(7)(b)(iv))",
+      "bounds": [
+        60,
+        null
+      ],
+      "trigger_may_never_occur": true
+    },
+    "time_convention": {
+      "unit": "integer_elapsed_days",
+      "computable": true,
+      "conditional": true,
+      "description": "Illustrative elapsed-day grid: day 0 is receipt/submission as specified; within d ends at day d, beyond d begins on day d+1. No calendar-date inference; commencement and implementing regulations assumed operative only where stated."
+    },
+    "unresolved": [
+      "Receipt date not established; hypothetical model permits delayed or absent receipt; this is not a claim that portal receipt ordinarily differs from submission. Actual implementation and counting convention also unresolved."
+    ],
+    "evidence_ids": [
+      "2026-1-465",
+      "2026-3-1456",
+      "2026-3-1669",
+      "2026-3-1890",
+      "2026-3-2128",
+      "2026-3-2352",
+      "2026-3-260"
+    ],
+    "possible_windows": [
+      [
+        61,
+        null
+      ]
+    ],
+    "guaranteed_windows": [],
+    "earliest_possible": 61,
+    "earliest_guaranteed": null,
+    "last_date": null,
+    "limitation_state": "NO_EXPRESS_LIMIT_IN_ENCODED_ROUTE",
+    "trace": [
+      {
+        "facts": {
+          "qualifying_unresolved": true,
+          "implemented": true
+        },
+        "selected_rule": "escalation",
+        "possible": [
+          [
+            61,
+            null
+          ]
+        ],
+        "guaranteed": []
+      }
+    ],
+    "label": "INDETERMINATE",
+    "reason": "POSSIBLE_BUT_NOT_NECESSARY",
+    "expected": "INDETERMINATE",
+    "matches_draft_expectation": true
+  }
+]
