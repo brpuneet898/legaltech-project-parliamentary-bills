@@ -1,0 +1,630 @@
+[
+  {
+    "case_id": "SYN-A",
+    "bill_id": null,
+    "kind": "synthetic",
+    "remedy_type": "statutory_appeal",
+    "query_day": 31,
+    "question": "Decide within 30 days of receipt; silence beyond deadline is deemed refusal; appeal may be filed on days 31–60 relative to receipt.",
+    "actor": "Applicant",
+    "authority": "Hypothetical appellate authority",
+    "jurisdiction": "Synthetic only",
+    "eligibility": [],
+    "trigger": "Encoded event",
+    "exceptions": [],
+    "cross_references": [],
+    "continuation": "Continued silence as stipulated; invented elapsed-day convention.",
+    "scope": "Synthetic test only",
+    "coverage": {
+      "reviewed": true,
+      "operative_pages": [],
+      "note": "Entire invented rule set in fixture."
+    },
+    "facts": {
+      "silent": true
+    },
+    "events": {
+      "receipt": {
+        "state": "range",
+        "lo": 0,
+        "hi": 0,
+        "optional": false
+      }
+    },
+    "rules": [
+      {
+        "id": "deemed_refusal_appeal",
+        "event": "receipt",
+        "start_offset": 31,
+        "end_offset": 60,
+        "guard": {
+          "silent": true
+        },
+        "priority": 0,
+        "effect": "allow",
+        "evidence_ids": [
+          "S-SYN-A"
+        ]
+      }
+    ],
+    "decision_deadline": {
+      "event": "receipt",
+      "offset": 30,
+      "relative": "30 days from receipt",
+      "evidence_ids": [
+        "S-SYN-A"
+      ]
+    },
+    "time_convention": {
+      "unit": "integer_elapsed_days",
+      "computable": true,
+      "conditional": true,
+      "description": "Illustrative elapsed-day grid: day 0 is receipt/submission as specified; within d ends at day d, beyond d begins on day d+1. No calendar-date inference; commencement and implementing regulations assumed operative only where stated."
+    },
+    "material_dependency": false,
+    "unresolved": [],
+    "evidence": [
+      {
+        "id": "S-SYN-A",
+        "clause": "invented clause",
+        "pdf_page": null,
+        "printed_page": null,
+        "source_path": null,
+        "start": null,
+        "end": null,
+        "quote": "Decide within 30 days of receipt; silence beyond deadline is deemed refusal; appeal may be filed on days 31–60 relative to receipt.",
+        "source_sha256": null,
+        "role": "synthetic"
+      }
+    ],
+    "apparent_interpretation": "Decide within 30 days of receipt; silence beyond deadline is deemed refusal; appeal may be filed on days 31–60 relative to receipt.",
+    "counterinterpretation": "Deeming by itself would not confer appeal; here appeal is explicit.",
+    "resolution": "AVAILABLE",
+    "expected": "AVAILABLE",
+    "adversarial_tags": [
+      "A"
+    ],
+    "annotation_status": "Synthetic developer fixture, not a real bill"
+  },
+  {
+    "case_id": "SYN-B",
+    "bill_id": null,
+    "kind": "synthetic",
+    "remedy_type": "statutory_appeal",
+    "query_day": 31,
+    "question": "Decide within 30 days of receipt. No appeal clause.",
+    "actor": "Applicant",
+    "authority": "Hypothetical appellate authority",
+    "jurisdiction": "Synthetic only",
+    "eligibility": [],
+    "trigger": "Encoded event",
+    "exceptions": [],
+    "cross_references": [],
+    "continuation": "Continued silence as stipulated; invented elapsed-day convention.",
+    "scope": "Synthetic test only",
+    "coverage": {
+      "reviewed": true,
+      "operative_pages": [],
+      "note": "Entire invented rule set in fixture."
+    },
+    "facts": {},
+    "events": {
+      "receipt": {
+        "state": "range",
+        "lo": 0,
+        "hi": 0,
+        "optional": false
+      }
+    },
+    "rules": [],
+    "decision_deadline": {
+      "event": "receipt",
+      "offset": 30,
+      "relative": "30 days from receipt",
+      "evidence_ids": [
+        "S-SYN-B"
+      ]
+    },
+    "time_convention": {
+      "unit": "integer_elapsed_days",
+      "computable": true,
+      "conditional": true,
+      "description": "Illustrative elapsed-day grid: day 0 is receipt/submission as specified; within d ends at day d, beyond d begins on day d+1. No calendar-date inference; commencement and implementing regulations assumed operative only where stated."
+    },
+    "material_dependency": false,
+    "unresolved": [],
+    "evidence": [
+      {
+        "id": "S-SYN-B",
+        "clause": "invented clause",
+        "pdf_page": null,
+        "printed_page": null,
+        "source_path": null,
+        "start": null,
+        "end": null,
+        "quote": "Decide within 30 days of receipt. No appeal clause.",
+        "source_sha256": null,
+        "role": "synthetic"
+      }
+    ],
+    "apparent_interpretation": "Decide within 30 days of receipt. No appeal clause.",
+    "counterinterpretation": "A missed duty is not an appeal permission.",
+    "resolution": "NO_EXPRESS_REMEDY",
+    "expected": "NO_EXPRESS_REMEDY",
+    "adversarial_tags": [
+      "B"
+    ],
+    "annotation_status": "Synthetic developer fixture, not a real bill"
+  },
+  {
+    "case_id": "SYN-C",
+    "bill_id": null,
+    "kind": "synthetic",
+    "remedy_type": "statutory_appeal",
+    "query_day": 31,
+    "question": "Appeal within 15 days of a written order. No written order ever occurs in stipulated continued-silence scenario.",
+    "actor": "Applicant",
+    "authority": "Hypothetical appellate authority",
+    "jurisdiction": "Synthetic only",
+    "eligibility": [],
+    "trigger": "Encoded event",
+    "exceptions": [],
+    "cross_references": [],
+    "continuation": "Continued silence as stipulated; invented elapsed-day convention.",
+    "scope": "Synthetic test only",
+    "coverage": {
+      "reviewed": true,
+      "operative_pages": [],
+      "note": "Entire invented rule set in fixture."
+    },
+    "facts": {},
+    "events": {
+      "order": {
+        "state": "absent",
+        "lo": null,
+        "hi": null,
+        "optional": true
+      }
+    },
+    "rules": [
+      {
+        "id": "written_order",
+        "event": "order",
+        "start_offset": 0,
+        "end_offset": 15,
+        "guard": {},
+        "priority": 0,
+        "effect": "allow",
+        "evidence_ids": [
+          "S-SYN-C"
+        ]
+      }
+    ],
+    "decision_deadline": null,
+    "time_convention": {
+      "unit": "integer_elapsed_days",
+      "computable": true,
+      "conditional": true,
+      "description": "Illustrative elapsed-day grid: day 0 is receipt/submission as specified; within d ends at day d, beyond d begins on day d+1. No calendar-date inference; commencement and implementing regulations assumed operative only where stated."
+    },
+    "material_dependency": false,
+    "unresolved": [],
+    "evidence": [
+      {
+        "id": "S-SYN-C",
+        "clause": "invented clause",
+        "pdf_page": null,
+        "printed_page": null,
+        "source_path": null,
+        "start": null,
+        "end": null,
+        "quote": "Appeal within 15 days of a written order. No written order ever occurs in stipulated continued-silence scenario.",
+        "source_sha256": null,
+        "role": "synthetic"
+      }
+    ],
+    "apparent_interpretation": "Appeal within 15 days of a written order. No written order ever occurs in stipulated continued-silence scenario.",
+    "counterinterpretation": "Silence is not an order.",
+    "resolution": "NOT_AVAILABLE",
+    "expected": "NOT_AVAILABLE",
+    "adversarial_tags": [
+      "C"
+    ],
+    "annotation_status": "Synthetic developer fixture, not a real bill"
+  },
+  {
+    "case_id": "SYN-D",
+    "bill_id": null,
+    "kind": "synthetic",
+    "remedy_type": "statutory_appeal",
+    "query_day": 31,
+    "question": "Decide 30 days after acknowledgement; appeal on expiry. Acknowledgement can occur at any nonnegative day or never.",
+    "actor": "Applicant",
+    "authority": "Hypothetical appellate authority",
+    "jurisdiction": "Synthetic only",
+    "eligibility": [],
+    "trigger": "Encoded event",
+    "exceptions": [],
+    "cross_references": [],
+    "continuation": "Continued silence as stipulated; invented elapsed-day convention.",
+    "scope": "Synthetic test only",
+    "coverage": {
+      "reviewed": true,
+      "operative_pages": [],
+      "note": "Entire invented rule set in fixture."
+    },
+    "facts": {},
+    "events": {
+      "ack": {
+        "state": "range",
+        "lo": 0,
+        "hi": null,
+        "optional": true
+      }
+    },
+    "rules": [
+      {
+        "id": "expiry",
+        "event": "ack",
+        "start_offset": 31,
+        "end_offset": null,
+        "guard": {},
+        "priority": 0,
+        "effect": "allow",
+        "evidence_ids": [
+          "S-SYN-D"
+        ]
+      }
+    ],
+    "decision_deadline": {
+      "event": "ack",
+      "offset": 30,
+      "relative": "30 days from acknowledgement",
+      "evidence_ids": [
+        "S-SYN-D"
+      ]
+    },
+    "time_convention": {
+      "unit": "integer_elapsed_days",
+      "computable": true,
+      "conditional": true,
+      "description": "Illustrative elapsed-day grid: day 0 is receipt/submission as specified; within d ends at day d, beyond d begins on day d+1. No calendar-date inference; commencement and implementing regulations assumed operative only where stated."
+    },
+    "material_dependency": false,
+    "unresolved": [],
+    "evidence": [
+      {
+        "id": "S-SYN-D",
+        "clause": "invented clause",
+        "pdf_page": null,
+        "printed_page": null,
+        "source_path": null,
+        "start": null,
+        "end": null,
+        "quote": "Decide 30 days after acknowledgement; appeal on expiry. Acknowledgement can occur at any nonnegative day or never.",
+        "source_sha256": null,
+        "role": "synthetic"
+      }
+    ],
+    "apparent_interpretation": "Decide 30 days after acknowledgement; appeal on expiry. Acknowledgement can occur at any nonnegative day or never.",
+    "counterinterpretation": "Acknowledgement is not guaranteed; no guaranteed appeal day.",
+    "resolution": "INDETERMINATE",
+    "expected": "INDETERMINATE",
+    "adversarial_tags": [
+      "D"
+    ],
+    "annotation_status": "Synthetic developer fixture, not a real bill"
+  },
+  {
+    "case_id": "SYN-E",
+    "bill_id": null,
+    "kind": "synthetic",
+    "remedy_type": "statutory_appeal",
+    "query_day": 35,
+    "question": "Appeal after day 30; if valid extension, appeal only after day 45. Extension is known valid.",
+    "actor": "Applicant",
+    "authority": "Hypothetical appellate authority",
+    "jurisdiction": "Synthetic only",
+    "eligibility": [],
+    "trigger": "Encoded event",
+    "exceptions": [],
+    "cross_references": [],
+    "continuation": "Continued silence as stipulated; invented elapsed-day convention.",
+    "scope": "Synthetic test only",
+    "coverage": {
+      "reviewed": true,
+      "operative_pages": [],
+      "note": "Entire invented rule set in fixture."
+    },
+    "facts": {
+      "extended": true
+    },
+    "events": {
+      "receipt": {
+        "state": "range",
+        "lo": 0,
+        "hi": 0,
+        "optional": false
+      }
+    },
+    "rules": [
+      {
+        "id": "ordinary",
+        "event": "receipt",
+        "start_offset": 31,
+        "end_offset": null,
+        "guard": {},
+        "priority": 0,
+        "effect": "allow",
+        "evidence_ids": [
+          "S-SYN-E"
+        ]
+      },
+      {
+        "id": "extended",
+        "event": "receipt",
+        "start_offset": 46,
+        "end_offset": null,
+        "guard": {
+          "extended": true
+        },
+        "priority": 1,
+        "effect": "allow",
+        "evidence_ids": [
+          "S-SYN-E"
+        ]
+      }
+    ],
+    "decision_deadline": null,
+    "time_convention": {
+      "unit": "integer_elapsed_days",
+      "computable": true,
+      "conditional": true,
+      "description": "Illustrative elapsed-day grid: day 0 is receipt/submission as specified; within d ends at day d, beyond d begins on day d+1. No calendar-date inference; commencement and implementing regulations assumed operative only where stated."
+    },
+    "material_dependency": false,
+    "unresolved": [],
+    "evidence": [
+      {
+        "id": "S-SYN-E",
+        "clause": "invented clause",
+        "pdf_page": null,
+        "printed_page": null,
+        "source_path": null,
+        "start": null,
+        "end": null,
+        "quote": "Appeal after day 30; if valid extension, appeal only after day 45. Extension is known valid.",
+        "source_sha256": null,
+        "role": "synthetic"
+      }
+    ],
+    "apparent_interpretation": "Appeal after day 30; if valid extension, appeal only after day 45. Extension is known valid.",
+    "counterinterpretation": "The proviso overrides the general rule.",
+    "resolution": "NOT_AVAILABLE",
+    "expected": "NOT_AVAILABLE",
+    "adversarial_tags": [
+      "E"
+    ],
+    "annotation_status": "Synthetic developer fixture, not a real bill"
+  },
+  {
+    "case_id": "SYN-F",
+    "bill_id": null,
+    "kind": "synthetic",
+    "remedy_type": "statutory_appeal",
+    "query_day": 31,
+    "question": "Appeal after the period specified in a missing external rule.",
+    "actor": "Applicant",
+    "authority": "Hypothetical appellate authority",
+    "jurisdiction": "Synthetic only",
+    "eligibility": [],
+    "trigger": "Encoded event",
+    "exceptions": [],
+    "cross_references": [],
+    "continuation": "Continued silence as stipulated; invented elapsed-day convention.",
+    "scope": "Synthetic test only",
+    "coverage": {
+      "reviewed": true,
+      "operative_pages": [],
+      "note": "Entire invented rule set in fixture."
+    },
+    "facts": {},
+    "events": {},
+    "rules": [],
+    "decision_deadline": null,
+    "time_convention": {
+      "unit": "integer_elapsed_days",
+      "computable": true,
+      "conditional": true,
+      "description": "Illustrative elapsed-day grid: day 0 is receipt/submission as specified; within d ends at day d, beyond d begins on day d+1. No calendar-date inference; commencement and implementing regulations assumed operative only where stated."
+    },
+    "material_dependency": true,
+    "unresolved": [
+      "Missing duration and filing procedure"
+    ],
+    "evidence": [
+      {
+        "id": "S-SYN-F",
+        "clause": "invented clause",
+        "pdf_page": null,
+        "printed_page": null,
+        "source_path": null,
+        "start": null,
+        "end": null,
+        "quote": "Appeal after the period specified in a missing external rule.",
+        "source_sha256": null,
+        "role": "synthetic"
+      }
+    ],
+    "apparent_interpretation": "Appeal after the period specified in a missing external rule.",
+    "counterinterpretation": "No exact duration can be inferred.",
+    "resolution": "INDETERMINATE",
+    "expected": "INDETERMINATE",
+    "adversarial_tags": [
+      "F"
+    ],
+    "annotation_status": "Synthetic developer fixture, not a real bill"
+  },
+  {
+    "case_id": "SYN-G",
+    "bill_id": null,
+    "kind": "synthetic",
+    "remedy_type": "statutory_appeal",
+    "query_day": 31,
+    "question": "Silence after 30 days is deemed approval; no appeal authorization.",
+    "actor": "Applicant",
+    "authority": "Hypothetical appellate authority",
+    "jurisdiction": "Synthetic only",
+    "eligibility": [],
+    "trigger": "Encoded event",
+    "exceptions": [],
+    "cross_references": [],
+    "continuation": "Continued silence as stipulated; invented elapsed-day convention.",
+    "scope": "Synthetic test only",
+    "coverage": {
+      "reviewed": true,
+      "operative_pages": [],
+      "note": "Entire invented rule set in fixture."
+    },
+    "facts": {},
+    "events": {
+      "receipt": {
+        "state": "range",
+        "lo": 0,
+        "hi": 0,
+        "optional": false
+      }
+    },
+    "rules": [],
+    "decision_deadline": {
+      "event": "receipt",
+      "offset": 30,
+      "relative": "30 days from receipt",
+      "evidence_ids": [
+        "S-SYN-G"
+      ]
+    },
+    "time_convention": {
+      "unit": "integer_elapsed_days",
+      "computable": true,
+      "conditional": true,
+      "description": "Illustrative elapsed-day grid: day 0 is receipt/submission as specified; within d ends at day d, beyond d begins on day d+1. No calendar-date inference; commencement and implementing regulations assumed operative only where stated."
+    },
+    "material_dependency": false,
+    "unresolved": [],
+    "evidence": [
+      {
+        "id": "S-SYN-G",
+        "clause": "invented clause",
+        "pdf_page": null,
+        "printed_page": null,
+        "source_path": null,
+        "start": null,
+        "end": null,
+        "quote": "Silence after 30 days is deemed approval; no appeal authorization.",
+        "source_sha256": null,
+        "role": "synthetic"
+      }
+    ],
+    "apparent_interpretation": "Silence after 30 days is deemed approval; no appeal authorization.",
+    "counterinterpretation": "Approval is not deemed refusal.",
+    "resolution": "NO_EXPRESS_REMEDY",
+    "expected": "NO_EXPRESS_REMEDY",
+    "adversarial_tags": [
+      "deemed_approval"
+    ],
+    "annotation_status": "Synthetic developer fixture, not a real bill"
+  },
+  {
+    "case_id": "SYN-H",
+    "bill_id": null,
+    "kind": "synthetic",
+    "remedy_type": "statutory_appeal",
+    "query_day": 35,
+    "question": "Two admissible extension readings: appeal on days 31–40 or 46–55. Extension status unknown.",
+    "actor": "Applicant",
+    "authority": "Hypothetical appellate authority",
+    "jurisdiction": "Synthetic only",
+    "eligibility": [],
+    "trigger": "Encoded event",
+    "exceptions": [],
+    "cross_references": [],
+    "continuation": "Continued silence as stipulated; invented elapsed-day convention.",
+    "scope": "Synthetic test only",
+    "coverage": {
+      "reviewed": true,
+      "operative_pages": [],
+      "note": "Entire invented rule set in fixture."
+    },
+    "facts": {
+      "extended": null
+    },
+    "events": {
+      "receipt": {
+        "state": "range",
+        "lo": 0,
+        "hi": 0,
+        "optional": false
+      }
+    },
+    "rules": [
+      {
+        "id": "ordinary",
+        "event": "receipt",
+        "start_offset": 31,
+        "end_offset": 40,
+        "guard": {},
+        "priority": 0,
+        "effect": "allow",
+        "evidence_ids": [
+          "S-SYN-H"
+        ]
+      },
+      {
+        "id": "extended",
+        "event": "receipt",
+        "start_offset": 46,
+        "end_offset": 55,
+        "guard": {
+          "extended": true
+        },
+        "priority": 1,
+        "effect": "allow",
+        "evidence_ids": [
+          "S-SYN-H"
+        ]
+      }
+    ],
+    "decision_deadline": null,
+    "time_convention": {
+      "unit": "integer_elapsed_days",
+      "computable": true,
+      "conditional": true,
+      "description": "Illustrative elapsed-day grid: day 0 is receipt/submission as specified; within d ends at day d, beyond d begins on day d+1. No calendar-date inference; commencement and implementing regulations assumed operative only where stated."
+    },
+    "material_dependency": false,
+    "unresolved": [],
+    "evidence": [
+      {
+        "id": "S-SYN-H",
+        "clause": "invented clause",
+        "pdf_page": null,
+        "printed_page": null,
+        "source_path": null,
+        "start": null,
+        "end": null,
+        "quote": "Two admissible extension readings: appeal on days 31–40 or 46–55. Extension status unknown.",
+        "source_sha256": null,
+        "role": "synthetic"
+      }
+    ],
+    "apparent_interpretation": "Two admissible extension readings: appeal on days 31–40 or 46–55. Extension status unknown.",
+    "counterinterpretation": "Do not merge disjoint windows or confuse latest start with guaranteed availability.",
+    "resolution": "INDETERMINATE",
+    "expected": "INDETERMINATE",
+    "adversarial_tags": [
+      "disjoint_guarantee"
+    ],
+    "annotation_status": "Synthetic developer fixture, not a real bill"
+  }
+]

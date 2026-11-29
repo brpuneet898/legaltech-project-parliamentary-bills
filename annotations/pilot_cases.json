@@ -1,0 +1,1507 @@
+[
+  {
+    "case_id": "AIR-01",
+    "bill_id": "BILL_004AF3FA5FC314E6",
+    "kind": "real",
+    "remedy_type": "statutory_appeal",
+    "query_day": 31,
+    "question": "Passenger reports excess fare to Central Government at day 0; no response at day 31. Is an express statutory appeal against silence provided?",
+    "actor": "Passenger",
+    "authority": "Central Government",
+    "jurisdiction": "India; competent authority specified only as in the bill",
+    "eligibility": [],
+    "trigger": "See encoded event and clause evidence; no trigger invented when absent",
+    "exceptions": [
+      "genuine difficulty can prevent/remove suspension under cl 4(1)"
+    ],
+    "cross_references": [
+      "cl 3 → cl 2",
+      "cl 5 → cl 4",
+      "cl 6 delegated rules"
+    ],
+    "continuation": "Hypothetical fact pattern; any ongoing unresolved condition remains true throughout projection; not a forecast of actual events.",
+    "scope": "Express route in operative introduced text only",
+    "coverage": {
+      "reviewed": true,
+      "operative_pages": [
+        1,
+        2
+      ],
+      "note": "Reviewed all operative clauses for target; annexures/memoranda are not new operative law."
+    },
+    "facts": {},
+    "events": {},
+    "rules": [],
+    "decision_deadline": null,
+    "time_convention": {
+      "unit": "integer_elapsed_days",
+      "computable": true,
+      "conditional": true,
+      "description": "Illustrative elapsed-day grid: day 0 is receipt/submission as specified; within d ends at day d, beyond d begins on day d+1. No calendar-date inference; commencement and implementing regulations assumed operative only where stated."
+    },
+    "material_dependency": false,
+    "unresolved": [
+      "Other legislation and future rules not evaluated; no claim about all remedies."
+    ],
+    "evidence": [
+      {
+        "id": "2015-1-468",
+        "clause": "2(1)",
+        "pdf_page": 1,
+        "printed_page": "1",
+        "source_path": "data/pages/2015_p01.txt",
+        "start": 468,
+        "end": 562,
+        "quote": "the Central Government shall determine the fare to be charged by any airline for air travel by",
+        "source_sha256": "84de7113cecdeebd8eaf73a0e06d5a86edfd19da4307d7f87a2a6e16fb45575d",
+        "role": "duty"
+      },
+      {
+        "id": "2015-2-446",
+        "clause": "3",
+        "pdf_page": 2,
+        "printed_page": "2",
+        "source_path": "data/pages/2015_p02.txt",
+        "start": 446,
+        "end": 517,
+        "quote": "route, shall not charge fare more than that determined under section 2.",
+        "source_sha256": "51e6c5b046bce6f1cf962bdcbc34ac05d7f3be0b81547a8fbd0590fc166b8136",
+        "role": "scope"
+      },
+      {
+        "id": "2015-2-809",
+        "clause": "4(1)",
+        "pdf_page": 2,
+        "printed_page": "2",
+        "source_path": "data/pages/2015_p02.txt",
+        "start": 809,
+        "end": 892,
+        "quote": "be suspended for one month immediately after hearing the view point of the airline:",
+        "source_sha256": "51e6c5b046bce6f1cf962bdcbc34ac05d7f3be0b81547a8fbd0590fc166b8136",
+        "role": "trigger"
+      },
+      {
+        "id": "2015-2-1072",
+        "clause": "4(1) proviso",
+        "pdf_page": 2,
+        "printed_page": "2",
+        "source_path": "data/pages/2015_p02.txt",
+        "start": 1072,
+        "end": 1129,
+        "quote": "may not suspend the licence or may remove the suspension.",
+        "source_sha256": "51e6c5b046bce6f1cf962bdcbc34ac05d7f3be0b81547a8fbd0590fc166b8136",
+        "role": "exception"
+      },
+      {
+        "id": "2015-2-1450",
+        "clause": "4(2) proviso",
+        "pdf_page": 2,
+        "printed_page": "2",
+        "source_path": "data/pages/2015_p02.txt",
+        "start": 1450,
+        "end": 1505,
+        "quote": "reasonable opportunity of being heard, to such airline.",
+        "source_sha256": "51e6c5b046bce6f1cf962bdcbc34ac05d7f3be0b81547a8fbd0590fc166b8136",
+        "role": "prerequisite"
+      },
+      {
+        "id": "2015-2-1611",
+        "clause": "5(i)–(iii)",
+        "pdf_page": 2,
+        "printed_page": "2",
+        "source_path": "data/pages/2015_p02.txt",
+        "start": 1611,
+        "end": 1842,
+        "quote": "(i) the scheduled flight is cancelled or delayed for more than two hours; (ii) it over charges; and (iii) it does not provide the facilities it offered to the passengers at such rates as may be determined by the Central Government.",
+        "source_sha256": "51e6c5b046bce6f1cf962bdcbc34ac05d7f3be0b81547a8fbd0590fc166b8136",
+        "role": "scope"
+      },
+      {
+        "id": "2015-2-1919",
+        "clause": "6(1)–(2)",
+        "pdf_page": 2,
+        "printed_page": "2",
+        "source_path": "data/pages/2015_p02.txt",
+        "start": 1919,
+        "end": 1972,
+        "quote": "make rules for carrying out the purposes of this Act.",
+        "source_sha256": "51e6c5b046bce6f1cf962bdcbc34ac05d7f3be0b81547a8fbd0590fc166b8136",
+        "role": "external_dependency"
+      },
+      {
+        "id": "2015-2-2063",
+        "clause": "6(2)",
+        "pdf_page": 2,
+        "printed_page": "2",
+        "source_path": "data/pages/2015_p02.txt",
+        "start": 2063,
+        "end": 2153,
+        "quote": "before each House of Parliament, while it is in session, for a total period of thirty days",
+        "source_sha256": "51e6c5b046bce6f1cf962bdcbc34ac05d7f3be0b81547a8fbd0590fc166b8136",
+        "role": "negative_time"
+      }
+    ],
+    "apparent_interpretation": "Fare duty, sanctions and compensation suggest a remedy.",
+    "counterinterpretation": "The hearing is for the airline, one month is suspension duration, and thirty days is parliamentary laying, not complaint disposal.",
+    "resolution": "No express appeal in clauses 1–6; external law not assessed.",
+    "expected": "NO_EXPRESS_REMEDY",
+    "adversarial_tags": [
+      "hard_negative",
+      "wrong_clock"
+    ],
+    "annotation_status": "AI-assisted draft, source-read; not independently legally validated"
+  },
+  {
+    "case_id": "AIR-02",
+    "bill_id": "BILL_004AF3FA5FC314E6",
+    "kind": "real",
+    "remedy_type": "compensation_claim_procedure",
+    "query_day": 31,
+    "question": "All three clause 5 conditions are assumed satisfied; airline has not paid. Can a passenger identify a time-bound procedure to enforce payment?",
+    "actor": "Passenger",
+    "authority": "Airline; Central Government determines rates",
+    "jurisdiction": "India; competent authority specified only as in the bill",
+    "eligibility": [
+      "All three listed conditions assumed true"
+    ],
+    "trigger": "See encoded event and clause evidence; no trigger invented when absent",
+    "exceptions": [],
+    "cross_references": [],
+    "continuation": "Hypothetical fact pattern; any ongoing unresolved condition remains true throughout projection; not a forecast of actual events.",
+    "scope": "Express route in operative introduced text only",
+    "coverage": {
+      "reviewed": true,
+      "operative_pages": [
+        1,
+        2
+      ],
+      "note": "Reviewed all operative clauses for target; annexures/memoranda are not new operative law."
+    },
+    "facts": {},
+    "events": {},
+    "rules": [],
+    "decision_deadline": null,
+    "time_convention": {
+      "unit": "integer_elapsed_days",
+      "computable": true,
+      "conditional": true,
+      "description": "Illustrative elapsed-day grid: day 0 is receipt/submission as specified; within d ends at day d, beyond d begins on day d+1. No calendar-date inference; commencement and implementing regulations assumed operative only where stated."
+    },
+    "material_dependency": true,
+    "unresolved": [
+      "Compensation rates and procedure not supplied; conjunction of conditions is not resolved beyond all-three-true scenario."
+    ],
+    "evidence": [
+      {
+        "id": "2015-2-446",
+        "clause": "3",
+        "pdf_page": 2,
+        "printed_page": "2",
+        "source_path": "data/pages/2015_p02.txt",
+        "start": 446,
+        "end": 517,
+        "quote": "route, shall not charge fare more than that determined under section 2.",
+        "source_sha256": "51e6c5b046bce6f1cf962bdcbc34ac05d7f3be0b81547a8fbd0590fc166b8136",
+        "role": "scope"
+      },
+      {
+        "id": "2015-2-809",
+        "clause": "4(1)",
+        "pdf_page": 2,
+        "printed_page": "2",
+        "source_path": "data/pages/2015_p02.txt",
+        "start": 809,
+        "end": 892,
+        "quote": "be suspended for one month immediately after hearing the view point of the airline:",
+        "source_sha256": "51e6c5b046bce6f1cf962bdcbc34ac05d7f3be0b81547a8fbd0590fc166b8136",
+        "role": "trigger"
+      },
+      {
+        "id": "2015-2-1611",
+        "clause": "5(i)–(iii)",
+        "pdf_page": 2,
+        "printed_page": "2",
+        "source_path": "data/pages/2015_p02.txt",
+        "start": 1611,
+        "end": 1842,
+        "quote": "(i) the scheduled flight is cancelled or delayed for more than two hours; (ii) it over charges; and (iii) it does not provide the facilities it offered to the passengers at such rates as may be determined by the Central Government.",
+        "source_sha256": "51e6c5b046bce6f1cf962bdcbc34ac05d7f3be0b81547a8fbd0590fc166b8136",
+        "role": "scope"
+      },
+      {
+        "id": "2015-2-1919",
+        "clause": "6(1)–(2)",
+        "pdf_page": 2,
+        "printed_page": "2",
+        "source_path": "data/pages/2015_p02.txt",
+        "start": 1919,
+        "end": 1972,
+        "quote": "make rules for carrying out the purposes of this Act.",
+        "source_sha256": "51e6c5b046bce6f1cf962bdcbc34ac05d7f3be0b81547a8fbd0590fc166b8136",
+        "role": "external_dependency"
+      }
+    ],
+    "apparent_interpretation": "Clause 5 creates a compensation entitlement.",
+    "counterinterpretation": "It does not identify a filing/adjudication procedure, payment deadline or rate; clause 6 rules may supply detail.",
+    "resolution": "Substantive duty is distinct from enforceable claim procedure. Material details indeterminate.",
+    "expected": "INDETERMINATE",
+    "adversarial_tags": [
+      "F",
+      "external_dependency"
+    ],
+    "annotation_status": "AI-assisted draft, source-read; not independently legally validated"
+  },
+  {
+    "case_id": "PG-01",
+    "bill_id": "BILL_00002DAF53076D3D",
+    "kind": "real",
+    "remedy_type": "statutory_appeal",
+    "query_day": 31,
+    "question": "Assume commencement and an eligible unemployed citizen with recognised masters degree, no fellowship and no higher research course; request for assistance unanswered. Is an express appeal against silence provided?",
+    "actor": "Unemployed post-graduate",
+    "authority": "Central Government",
+    "jurisdiction": "India; competent authority specified only as in the bill",
+    "eligibility": [
+      "citizen, recognised qualification, unemployed, no fellowship, no higher research course"
+    ],
+    "trigger": "See encoded event and clause evidence; no trigger invented when absent",
+    "exceptions": [
+      "cl 4(2) overrides cl 4(1); different rates cl 4(3) proviso"
+    ],
+    "cross_references": [
+      "cl 2(b) → cl 6"
+    ],
+    "continuation": "Hypothetical fact pattern; any ongoing unresolved condition remains true throughout projection; not a forecast of actual events.",
+    "scope": "Express route in operative introduced text only",
+    "coverage": {
+      "reviewed": true,
+      "operative_pages": [
+        1,
+        2
+      ],
+      "note": "Reviewed all operative clauses for target; annexures/memoranda are not new operative law."
+    },
+    "facts": {},
+    "events": {},
+    "rules": [],
+    "decision_deadline": null,
+    "time_convention": {
+      "unit": "integer_elapsed_days",
+      "computable": true,
+      "conditional": true,
+      "description": "Illustrative elapsed-day grid: day 0 is receipt/submission as specified; within d ends at day d, beyond d begins on day d+1. No calendar-date inference; commencement and implementing regulations assumed operative only where stated."
+    },
+    "material_dependency": false,
+    "unresolved": [
+      "Actual commencement and external law not assessed."
+    ],
+    "evidence": [
+      {
+        "id": "2019-1-516",
+        "clause": "1(3)",
+        "pdf_page": 1,
+        "printed_page": "1",
+        "source_path": "data/pages/2019_p01.txt",
+        "start": 516,
+        "end": 549,
+        "quote": "in the Official Gazette, appoint.",
+        "source_sha256": "b97086ccb2c85f010458e1720c9283f9a8a6b52658167b6204f9c1bf11a97f61",
+        "role": "commencement"
+      },
+      {
+        "id": "2019-2-84",
+        "clause": "2(a)",
+        "pdf_page": 2,
+        "printed_page": "2",
+        "source_path": "data/pages/2019_p02.txt",
+        "start": 84,
+        "end": 197,
+        "quote": "any citizen who holds a master's degree or equivalent qualification from any recognised university or institution",
+        "source_sha256": "603c4d880f750374fd5b06704d803ae477431d5f47b991364067a3d636a966c2",
+        "role": "eligibility"
+      },
+      {
+        "id": "2019-2-501",
+        "clause": "4(1)",
+        "pdf_page": 2,
+        "printed_page": "2",
+        "source_path": "data/pages/2019_p02.txt",
+        "start": 501,
+        "end": 668,
+        "quote": "Every unemployed post-graduate, till he is gainfully employed, shall, be entitled to financial assistance at such rate, as the Central Government may deem appropriate.",
+        "source_sha256": "603c4d880f750374fd5b06704d803ae477431d5f47b991364067a3d636a966c2",
+        "role": "entitlement"
+      },
+      {
+        "id": "2019-2-728",
+        "clause": "4(2)",
+        "pdf_page": 2,
+        "printed_page": "2",
+        "source_path": "data/pages/2019_p02.txt",
+        "start": 728,
+        "end": 978,
+        "quote": "no financial assistance shall be provided to an unemployed post-graduate if— (a) he is receiving any fellowship or scholarship under any scheme of the Central Government or a State Government; or (b) he is registered under any higher research course.",
+        "source_sha256": "603c4d880f750374fd5b06704d803ae477431d5f47b991364067a3d636a966c2",
+        "role": "exception"
+      },
+      {
+        "id": "2019-2-1218",
+        "clause": "4(3) proviso",
+        "pdf_page": 2,
+        "printed_page": "2",
+        "source_path": "data/pages/2019_p02.txt",
+        "start": 1218,
+        "end": 1320,
+        "quote": "different rates of financial assistance may be prescribed for post- graduates on the basis of subjects",
+        "source_sha256": "603c4d880f750374fd5b06704d803ae477431d5f47b991364067a3d636a966c2",
+        "role": "exception"
+      },
+      {
+        "id": "2019-2-1702",
+        "clause": "6(1)",
+        "pdf_page": 2,
+        "printed_page": "2",
+        "source_path": "data/pages/2019_p02.txt",
+        "start": 1702,
+        "end": 1755,
+        "quote": "make rules for carrying out the purposes of this Act.",
+        "source_sha256": "603c4d880f750374fd5b06704d803ae477431d5f47b991364067a3d636a966c2",
+        "role": "external_dependency"
+      },
+      {
+        "id": "2019-2-1846",
+        "clause": "6(2)",
+        "pdf_page": 2,
+        "printed_page": "2",
+        "source_path": "data/pages/2019_p02.txt",
+        "start": 1846,
+        "end": 1937,
+        "quote": "before each House of Parliament, while it is in session, for a total period of thirty days,",
+        "source_sha256": "603c4d880f750374fd5b06704d803ae477431d5f47b991364067a3d636a966c2",
+        "role": "negative_time"
+      }
+    ],
+    "apparent_interpretation": "Clause 4 creates an entitlement which may suggest appeal.",
+    "counterinterpretation": "No decision or appeal procedure; rule-laying thirty days is unrelated.",
+    "resolution": "No express appeal in clauses 1–6, not no remedy in all law.",
+    "expected": "NO_EXPRESS_REMEDY",
+    "adversarial_tags": [
+      "hard_negative",
+      "wrong_clock"
+    ],
+    "annotation_status": "AI-assisted draft, source-read; not independently legally validated"
+  },
+  {
+    "case_id": "PG-02",
+    "bill_id": "BILL_00002DAF53076D3D",
+    "kind": "real",
+    "remedy_type": "training_request_procedure",
+    "query_day": 31,
+    "question": "Unemployed post-graduate requests skill/apprenticeship training; no answer. Can the prescribed procedure and deadline be determined?",
+    "actor": "Post-graduate",
+    "authority": "Central Government",
+    "jurisdiction": "India; competent authority specified only as in the bill",
+    "eligibility": [],
+    "trigger": "See encoded event and clause evidence; no trigger invented when absent",
+    "exceptions": [],
+    "cross_references": [
+      "cl 2(b), 5, 6"
+    ],
+    "continuation": "Hypothetical fact pattern; any ongoing unresolved condition remains true throughout projection; not a forecast of actual events.",
+    "scope": "Express route in operative introduced text only",
+    "coverage": {
+      "reviewed": true,
+      "operative_pages": [
+        1,
+        2
+      ],
+      "note": "Reviewed all operative clauses for target; annexures/memoranda are not new operative law."
+    },
+    "facts": {},
+    "events": {},
+    "rules": [],
+    "decision_deadline": null,
+    "time_convention": {
+      "unit": "integer_elapsed_days",
+      "computable": true,
+      "conditional": true,
+      "description": "Illustrative elapsed-day grid: day 0 is receipt/submission as specified; within d ends at day d, beyond d begins on day d+1. No calendar-date inference; commencement and implementing regulations assumed operative only where stated."
+    },
+    "material_dependency": true,
+    "unresolved": [
+      "Prescribed manner and competent processing authority/deadline unavailable."
+    ],
+    "evidence": [
+      {
+        "id": "2019-1-516",
+        "clause": "1(3)",
+        "pdf_page": 1,
+        "printed_page": "1",
+        "source_path": "data/pages/2019_p01.txt",
+        "start": 516,
+        "end": 549,
+        "quote": "in the Official Gazette, appoint.",
+        "source_sha256": "b97086ccb2c85f010458e1720c9283f9a8a6b52658167b6204f9c1bf11a97f61",
+        "role": "commencement"
+      },
+      {
+        "id": "2019-2-84",
+        "clause": "2(a)",
+        "pdf_page": 2,
+        "printed_page": "2",
+        "source_path": "data/pages/2019_p02.txt",
+        "start": 84,
+        "end": 197,
+        "quote": "any citizen who holds a master's degree or equivalent qualification from any recognised university or institution",
+        "source_sha256": "603c4d880f750374fd5b06704d803ae477431d5f47b991364067a3d636a966c2",
+        "role": "eligibility"
+      },
+      {
+        "id": "2019-2-375",
+        "clause": "3",
+        "pdf_page": 2,
+        "printed_page": "2",
+        "source_path": "data/pages/2019_p02.txt",
+        "start": 375,
+        "end": 493,
+        "quote": "The Central Government shall endeavour to provide to every post-graduate an employment according to his qualification.",
+        "source_sha256": "603c4d880f750374fd5b06704d803ae477431d5f47b991364067a3d636a966c2",
+        "role": "duty"
+      },
+      {
+        "id": "2019-2-1589",
+        "clause": "5",
+        "pdf_page": 2,
+        "printed_page": "2",
+        "source_path": "data/pages/2019_p02.txt",
+        "start": 1589,
+        "end": 1625,
+        "quote": "in such manner as may be prescribed.",
+        "source_sha256": "603c4d880f750374fd5b06704d803ae477431d5f47b991364067a3d636a966c2",
+        "role": "external_dependency"
+      },
+      {
+        "id": "2019-2-1702",
+        "clause": "6(1)",
+        "pdf_page": 2,
+        "printed_page": "2",
+        "source_path": "data/pages/2019_p02.txt",
+        "start": 1702,
+        "end": 1755,
+        "quote": "make rules for carrying out the purposes of this Act.",
+        "source_sha256": "603c4d880f750374fd5b06704d803ae477431d5f47b991364067a3d636a966c2",
+        "role": "external_dependency"
+      },
+      {
+        "id": "2019-2-1846",
+        "clause": "6(2)",
+        "pdf_page": 2,
+        "printed_page": "2",
+        "source_path": "data/pages/2019_p02.txt",
+        "start": 1846,
+        "end": 1937,
+        "quote": "before each House of Parliament, while it is in session, for a total period of thirty days,",
+        "source_sha256": "603c4d880f750374fd5b06704d803ae477431d5f47b991364067a3d636a966c2",
+        "role": "negative_time"
+      }
+    ],
+    "apparent_interpretation": "Clause 5 requires training provision.",
+    "counterinterpretation": "Manner is prescribed; endeavour in cl 3 is not an individual appointment deadline.",
+    "resolution": "Missing implementing rules and no express disposal clock; indeterminate procedure.",
+    "expected": "INDETERMINATE",
+    "adversarial_tags": [
+      "F",
+      "external_dependency"
+    ],
+    "annotation_status": "AI-assisted draft, source-read; not independently legally validated"
+  },
+  {
+    "case_id": "FOOD-01",
+    "bill_id": "BILL_001C92969089FEFC",
+    "kind": "real",
+    "remedy_type": "automatic_escalation_state",
+    "query_day": 60,
+    "question": "Assume proposed section 23 implemented, qualifying portal complaint received on day 0 and continuously unresolved through day 60. Is the specified automatic escalation trigger reached at elapsed-day checkpoint 60?",
+    "actor": "Consumer complainant",
+    "authority": "State Commissioner of Food Safety",
+    "jurisdiction": "India; competent authority specified only as in the bill",
+    "eligibility": [
+      "qualifying portal complaint; receipt known; remains unresolved; assumed commencement and implementation"
+    ],
+    "trigger": "See encoded event and clause evidence; no trigger invented when absent",
+    "exceptions": [
+      "23(5) extended timelines concern operator compliance, not complaint escalation"
+    ],
+    "cross_references": [
+      "cl 3 substitutes s23; 23(7) regulations"
+    ],
+    "continuation": "Hypothetical fact pattern; any ongoing unresolved condition remains true throughout projection; not a forecast of actual events.",
+    "scope": "Express route in operative introduced text only",
+    "coverage": {
+      "reviewed": true,
+      "operative_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "note": "Reviewed all operative clauses for target; annexures/memoranda are not new operative law."
+    },
+    "facts": {
+      "qualifying_unresolved": true,
+      "implemented": true
+    },
+    "events": {
+      "receipt": {
+        "state": "range",
+        "lo": 0,
+        "hi": 0,
+        "optional": false
+      }
+    },
+    "rules": [
+      {
+        "id": "escalation",
+        "event": "receipt",
+        "start_offset": 61,
+        "end_offset": null,
+        "guard": {
+          "qualifying_unresolved": true,
+          "implemented": true
+        },
+        "priority": 0,
+        "effect": "allow",
+        "evidence_ids": [
+          "2026-3-1456",
+          "2026-3-2128",
+          "2026-3-2352"
+        ]
+      }
+    ],
+    "decision_deadline": {
+      "event": "receipt",
+      "offset": 60,
+      "relative": "within sixty days from receipt (proposed 23(7)(b)(iv))",
+      "evidence_ids": [
+        "2026-3-2128"
+      ]
+    },
+    "time_convention": {
+      "unit": "integer_elapsed_days",
+      "computable": true,
+      "conditional": true,
+      "description": "Illustrative elapsed-day grid: day 0 is receipt/submission as specified; within d ends at day d, beyond d begins on day d+1. No calendar-date inference; commencement and implementing regulations assumed operative only where stated."
+    },
+    "material_dependency": false,
+    "unresolved": [
+      "Actual commencement, implementation and exact civil calendar counting not verified; day grid only."
+    ],
+    "evidence": [
+      {
+        "id": "2026-1-465",
+        "clause": "1(2)",
+        "pdf_page": 1,
+        "printed_page": "1",
+        "source_path": "data/pages/2026_p01.txt",
+        "start": 465,
+        "end": 498,
+        "quote": "in the Official Gazette, appoint.",
+        "source_sha256": "d0fa712a9d3a7601bb84016a5780f278065fd804c6e1b10a5c89381a163ccaea",
+        "role": "commencement"
+      },
+      {
+        "id": "2026-3-1456",
+        "clause": "3 → proposed 23(7)(b)",
+        "pdf_page": 3,
+        "printed_page": "3",
+        "source_path": "data/pages/2026_p03.txt",
+        "start": 1456,
+        "end": 1650,
+        "quote": "creation of an online public portal under the Food Authority for submission, acknowledgment and tracking of complaints relating to mislabelling, misleading claims or incorrect nutritional grades",
+        "source_sha256": "16a68e1ebc3eaeee5ad6b0eb04e6a63d7106357367c7068427bac03b57433362",
+        "role": "scope"
+      },
+      {
+        "id": "2026-3-1669",
+        "clause": "3 → proposed 23(7)(b)(i)",
+        "pdf_page": 3,
+        "printed_page": "3",
+        "source_path": "data/pages/2026_p03.txt",
+        "start": 1669,
+        "end": 1797,
+        "quote": "automatically acknowledge receipt of every complaint within twenty-four hours of submission, assigning a unique tracking number;",
+        "source_sha256": "16a68e1ebc3eaeee5ad6b0eb04e6a63d7106357367c7068427bac03b57433362",
+        "role": "trigger"
+      },
+      {
+        "id": "2026-3-1890",
+        "clause": "3 → proposed 23(7)(b)(ii)–(iii)",
+        "pdf_page": 3,
+        "printed_page": "3",
+        "source_path": "data/pages/2026_p03.txt",
+        "start": 1890,
+        "end": 2084,
+        "quote": "within forty- eight hours of receipt for preliminary scrutiny; (iii) require the Designated Officer to cause an initial verification or inspection to be undertaken within fifteen days of receipt",
+        "source_sha256": "16a68e1ebc3eaeee5ad6b0eb04e6a63d7106357367c7068427bac03b57433362",
+        "role": "trigger"
+      },
+      {
+        "id": "2026-3-2128",
+        "clause": "3 → proposed 23(7)(b)(iv)",
+        "pdf_page": 3,
+        "printed_page": "3",
+        "source_path": "data/pages/2026_p03.txt",
+        "start": 2128,
+        "end": 2347,
+        "quote": "require that final action or closure of the complaint, including laboratory results and enforcement measures, be completed and uploaded within a period not exceeding sixty days from the date of receipt of the complaint;",
+        "source_sha256": "16a68e1ebc3eaeee5ad6b0eb04e6a63d7106357367c7068427bac03b57433362",
+        "role": "duty"
+      },
+      {
+        "id": "2026-3-2352",
+        "clause": "3 → proposed 23(7)(b)(v)",
+        "pdf_page": 3,
+        "printed_page": "3",
+        "source_path": "data/pages/2026_p03.txt",
+        "start": 2352,
+        "end": 2541,
+        "quote": "provide for automatic escalation of any unresolved complaint beyond sixty days to the State Commissioner of Food Safety, and beyond ninety days to the Food Authority for supervisory review;",
+        "source_sha256": "16a68e1ebc3eaeee5ad6b0eb04e6a63d7106357367c7068427bac03b57433362",
+        "role": "authorization"
+      },
+      {
+        "id": "2026-3-260",
+        "clause": "3 → proposed 23(5)",
+        "pdf_page": 3,
+        "printed_page": "3",
+        "source_path": "data/pages/2026_p03.txt",
+        "start": 260,
+        "end": 322,
+        "quote": "extended timelines for such classes of food business operators",
+        "source_sha256": "16a68e1ebc3eaeee5ad6b0eb04e6a63d7106357367c7068427bac03b57433362",
+        "role": "exception_scope"
+      }
+    ],
+    "apparent_interpretation": "Unresolved complaints are automatically escalated beyond sixty/ninety days.",
+    "counterinterpretation": "Do not conflate deadline with trigger, submission with receipt, or automatic escalation with a filed appeal. Implementing regulations and calendar details are not supplied.",
+    "resolution": "Conditional trigger result on elapsed-day convention; not assurance of actual transfer or availability of a statutory appeal.",
+    "expected": "NOT_AVAILABLE",
+    "adversarial_tags": [
+      "B",
+      "boundary",
+      "remedy_distinction"
+    ],
+    "annotation_status": "AI-assisted draft, source-read; not independently legally validated"
+  },
+  {
+    "case_id": "FOOD-02",
+    "bill_id": "BILL_001C92969089FEFC",
+    "kind": "real",
+    "remedy_type": "automatic_escalation_state",
+    "query_day": 61,
+    "question": "Assume proposed section 23 implemented, qualifying portal complaint received on day 0 and continuously unresolved through day 61. Is the specified automatic escalation trigger reached at elapsed-day checkpoint 61?",
+    "actor": "Consumer complainant",
+    "authority": "State Commissioner of Food Safety",
+    "jurisdiction": "India; competent authority specified only as in the bill",
+    "eligibility": [
+      "qualifying portal complaint; receipt known; remains unresolved; assumed commencement and implementation"
+    ],
+    "trigger": "See encoded event and clause evidence; no trigger invented when absent",
+    "exceptions": [
+      "23(5) extended timelines concern operator compliance, not complaint escalation"
+    ],
+    "cross_references": [
+      "cl 3 substitutes s23; 23(7) regulations"
+    ],
+    "continuation": "Hypothetical fact pattern; any ongoing unresolved condition remains true throughout projection; not a forecast of actual events.",
+    "scope": "Express route in operative introduced text only",
+    "coverage": {
+      "reviewed": true,
+      "operative_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "note": "Reviewed all operative clauses for target; annexures/memoranda are not new operative law."
+    },
+    "facts": {
+      "qualifying_unresolved": true,
+      "implemented": true
+    },
+    "events": {
+      "receipt": {
+        "state": "range",
+        "lo": 0,
+        "hi": 0,
+        "optional": false
+      }
+    },
+    "rules": [
+      {
+        "id": "escalation",
+        "event": "receipt",
+        "start_offset": 61,
+        "end_offset": null,
+        "guard": {
+          "qualifying_unresolved": true,
+          "implemented": true
+        },
+        "priority": 0,
+        "effect": "allow",
+        "evidence_ids": [
+          "2026-3-1456",
+          "2026-3-2128",
+          "2026-3-2352"
+        ]
+      }
+    ],
+    "decision_deadline": {
+      "event": "receipt",
+      "offset": 60,
+      "relative": "within sixty days from receipt (proposed 23(7)(b)(iv))",
+      "evidence_ids": [
+        "2026-3-2128"
+      ]
+    },
+    "time_convention": {
+      "unit": "integer_elapsed_days",
+      "computable": true,
+      "conditional": true,
+      "description": "Illustrative elapsed-day grid: day 0 is receipt/submission as specified; within d ends at day d, beyond d begins on day d+1. No calendar-date inference; commencement and implementing regulations assumed operative only where stated."
+    },
+    "material_dependency": false,
+    "unresolved": [
+      "Actual commencement, implementation and exact civil calendar counting not verified; day grid only."
+    ],
+    "evidence": [
+      {
+        "id": "2026-1-465",
+        "clause": "1(2)",
+        "pdf_page": 1,
+        "printed_page": "1",
+        "source_path": "data/pages/2026_p01.txt",
+        "start": 465,
+        "end": 498,
+        "quote": "in the Official Gazette, appoint.",
+        "source_sha256": "d0fa712a9d3a7601bb84016a5780f278065fd804c6e1b10a5c89381a163ccaea",
+        "role": "commencement"
+      },
+      {
+        "id": "2026-3-1456",
+        "clause": "3 → proposed 23(7)(b)",
+        "pdf_page": 3,
+        "printed_page": "3",
+        "source_path": "data/pages/2026_p03.txt",
+        "start": 1456,
+        "end": 1650,
+        "quote": "creation of an online public portal under the Food Authority for submission, acknowledgment and tracking of complaints relating to mislabelling, misleading claims or incorrect nutritional grades",
+        "source_sha256": "16a68e1ebc3eaeee5ad6b0eb04e6a63d7106357367c7068427bac03b57433362",
+        "role": "scope"
+      },
+      {
+        "id": "2026-3-1669",
+        "clause": "3 → proposed 23(7)(b)(i)",
+        "pdf_page": 3,
+        "printed_page": "3",
+        "source_path": "data/pages/2026_p03.txt",
+        "start": 1669,
+        "end": 1797,
+        "quote": "automatically acknowledge receipt of every complaint within twenty-four hours of submission, assigning a unique tracking number;",
+        "source_sha256": "16a68e1ebc3eaeee5ad6b0eb04e6a63d7106357367c7068427bac03b57433362",
+        "role": "trigger"
+      },
+      {
+        "id": "2026-3-1890",
+        "clause": "3 → proposed 23(7)(b)(ii)–(iii)",
+        "pdf_page": 3,
+        "printed_page": "3",
+        "source_path": "data/pages/2026_p03.txt",
+        "start": 1890,
+        "end": 2084,
+        "quote": "within forty- eight hours of receipt for preliminary scrutiny; (iii) require the Designated Officer to cause an initial verification or inspection to be undertaken within fifteen days of receipt",
+        "source_sha256": "16a68e1ebc3eaeee5ad6b0eb04e6a63d7106357367c7068427bac03b57433362",
+        "role": "trigger"
+      },
+      {
+        "id": "2026-3-2128",
+        "clause": "3 → proposed 23(7)(b)(iv)",
+        "pdf_page": 3,
+        "printed_page": "3",
+        "source_path": "data/pages/2026_p03.txt",
+        "start": 2128,
+        "end": 2347,
+        "quote": "require that final action or closure of the complaint, including laboratory results and enforcement measures, be completed and uploaded within a period not exceeding sixty days from the date of receipt of the complaint;",
+        "source_sha256": "16a68e1ebc3eaeee5ad6b0eb04e6a63d7106357367c7068427bac03b57433362",
+        "role": "duty"
+      },
+      {
+        "id": "2026-3-2352",
+        "clause": "3 → proposed 23(7)(b)(v)",
+        "pdf_page": 3,
+        "printed_page": "3",
+        "source_path": "data/pages/2026_p03.txt",
+        "start": 2352,
+        "end": 2541,
+        "quote": "provide for automatic escalation of any unresolved complaint beyond sixty days to the State Commissioner of Food Safety, and beyond ninety days to the Food Authority for supervisory review;",
+        "source_sha256": "16a68e1ebc3eaeee5ad6b0eb04e6a63d7106357367c7068427bac03b57433362",
+        "role": "authorization"
+      },
+      {
+        "id": "2026-3-260",
+        "clause": "3 → proposed 23(5)",
+        "pdf_page": 3,
+        "printed_page": "3",
+        "source_path": "data/pages/2026_p03.txt",
+        "start": 260,
+        "end": 322,
+        "quote": "extended timelines for such classes of food business operators",
+        "source_sha256": "16a68e1ebc3eaeee5ad6b0eb04e6a63d7106357367c7068427bac03b57433362",
+        "role": "exception_scope"
+      }
+    ],
+    "apparent_interpretation": "Unresolved complaints are automatically escalated beyond sixty/ninety days.",
+    "counterinterpretation": "Do not conflate deadline with trigger, submission with receipt, or automatic escalation with a filed appeal. Implementing regulations and calendar details are not supplied.",
+    "resolution": "Conditional trigger result on elapsed-day convention; not assurance of actual transfer or availability of a statutory appeal.",
+    "expected": "AVAILABLE",
+    "adversarial_tags": [
+      "B",
+      "boundary",
+      "remedy_distinction"
+    ],
+    "annotation_status": "AI-assisted draft, source-read; not independently legally validated"
+  },
+  {
+    "case_id": "FOOD-03",
+    "bill_id": "BILL_001C92969089FEFC",
+    "kind": "real",
+    "remedy_type": "supervisory_review_escalation",
+    "query_day": 91,
+    "question": "Assume proposed section 23 implemented, qualifying portal complaint received on day 0 and continuously unresolved through day 91. Is the specified automatic escalation trigger reached at elapsed-day checkpoint 91?",
+    "actor": "Consumer complainant",
+    "authority": "Food Authority",
+    "jurisdiction": "India; competent authority specified only as in the bill",
+    "eligibility": [
+      "qualifying portal complaint; receipt known; remains unresolved; assumed commencement and implementation"
+    ],
+    "trigger": "See encoded event and clause evidence; no trigger invented when absent",
+    "exceptions": [
+      "23(5) extended timelines concern operator compliance, not complaint escalation"
+    ],
+    "cross_references": [
+      "cl 3 substitutes s23; 23(7) regulations"
+    ],
+    "continuation": "Hypothetical fact pattern; any ongoing unresolved condition remains true throughout projection; not a forecast of actual events.",
+    "scope": "Express route in operative introduced text only",
+    "coverage": {
+      "reviewed": true,
+      "operative_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "note": "Reviewed all operative clauses for target; annexures/memoranda are not new operative law."
+    },
+    "facts": {
+      "qualifying_unresolved": true,
+      "implemented": true
+    },
+    "events": {
+      "receipt": {
+        "state": "range",
+        "lo": 0,
+        "hi": 0,
+        "optional": false
+      }
+    },
+    "rules": [
+      {
+        "id": "escalation",
+        "event": "receipt",
+        "start_offset": 91,
+        "end_offset": null,
+        "guard": {
+          "qualifying_unresolved": true,
+          "implemented": true
+        },
+        "priority": 0,
+        "effect": "allow",
+        "evidence_ids": [
+          "2026-3-1456",
+          "2026-3-2128",
+          "2026-3-2352"
+        ]
+      }
+    ],
+    "decision_deadline": {
+      "event": "receipt",
+      "offset": 60,
+      "relative": "within sixty days from receipt (proposed 23(7)(b)(iv))",
+      "evidence_ids": [
+        "2026-3-2128"
+      ]
+    },
+    "time_convention": {
+      "unit": "integer_elapsed_days",
+      "computable": true,
+      "conditional": true,
+      "description": "Illustrative elapsed-day grid: day 0 is receipt/submission as specified; within d ends at day d, beyond d begins on day d+1. No calendar-date inference; commencement and implementing regulations assumed operative only where stated."
+    },
+    "material_dependency": false,
+    "unresolved": [
+      "Actual commencement, implementation and exact civil calendar counting not verified; day grid only."
+    ],
+    "evidence": [
+      {
+        "id": "2026-1-465",
+        "clause": "1(2)",
+        "pdf_page": 1,
+        "printed_page": "1",
+        "source_path": "data/pages/2026_p01.txt",
+        "start": 465,
+        "end": 498,
+        "quote": "in the Official Gazette, appoint.",
+        "source_sha256": "d0fa712a9d3a7601bb84016a5780f278065fd804c6e1b10a5c89381a163ccaea",
+        "role": "commencement"
+      },
+      {
+        "id": "2026-3-1456",
+        "clause": "3 → proposed 23(7)(b)",
+        "pdf_page": 3,
+        "printed_page": "3",
+        "source_path": "data/pages/2026_p03.txt",
+        "start": 1456,
+        "end": 1650,
+        "quote": "creation of an online public portal under the Food Authority for submission, acknowledgment and tracking of complaints relating to mislabelling, misleading claims or incorrect nutritional grades",
+        "source_sha256": "16a68e1ebc3eaeee5ad6b0eb04e6a63d7106357367c7068427bac03b57433362",
+        "role": "scope"
+      },
+      {
+        "id": "2026-3-1669",
+        "clause": "3 → proposed 23(7)(b)(i)",
+        "pdf_page": 3,
+        "printed_page": "3",
+        "source_path": "data/pages/2026_p03.txt",
+        "start": 1669,
+        "end": 1797,
+        "quote": "automatically acknowledge receipt of every complaint within twenty-four hours of submission, assigning a unique tracking number;",
+        "source_sha256": "16a68e1ebc3eaeee5ad6b0eb04e6a63d7106357367c7068427bac03b57433362",
+        "role": "trigger"
+      },
+      {
+        "id": "2026-3-1890",
+        "clause": "3 → proposed 23(7)(b)(ii)–(iii)",
+        "pdf_page": 3,
+        "printed_page": "3",
+        "source_path": "data/pages/2026_p03.txt",
+        "start": 1890,
+        "end": 2084,
+        "quote": "within forty- eight hours of receipt for preliminary scrutiny; (iii) require the Designated Officer to cause an initial verification or inspection to be undertaken within fifteen days of receipt",
+        "source_sha256": "16a68e1ebc3eaeee5ad6b0eb04e6a63d7106357367c7068427bac03b57433362",
+        "role": "trigger"
+      },
+      {
+        "id": "2026-3-2128",
+        "clause": "3 → proposed 23(7)(b)(iv)",
+        "pdf_page": 3,
+        "printed_page": "3",
+        "source_path": "data/pages/2026_p03.txt",
+        "start": 2128,
+        "end": 2347,
+        "quote": "require that final action or closure of the complaint, including laboratory results and enforcement measures, be completed and uploaded within a period not exceeding sixty days from the date of receipt of the complaint;",
+        "source_sha256": "16a68e1ebc3eaeee5ad6b0eb04e6a63d7106357367c7068427bac03b57433362",
+        "role": "duty"
+      },
+      {
+        "id": "2026-3-2352",
+        "clause": "3 → proposed 23(7)(b)(v)",
+        "pdf_page": 3,
+        "printed_page": "3",
+        "source_path": "data/pages/2026_p03.txt",
+        "start": 2352,
+        "end": 2541,
+        "quote": "provide for automatic escalation of any unresolved complaint beyond sixty days to the State Commissioner of Food Safety, and beyond ninety days to the Food Authority for supervisory review;",
+        "source_sha256": "16a68e1ebc3eaeee5ad6b0eb04e6a63d7106357367c7068427bac03b57433362",
+        "role": "authorization"
+      },
+      {
+        "id": "2026-3-260",
+        "clause": "3 → proposed 23(5)",
+        "pdf_page": 3,
+        "printed_page": "3",
+        "source_path": "data/pages/2026_p03.txt",
+        "start": 260,
+        "end": 322,
+        "quote": "extended timelines for such classes of food business operators",
+        "source_sha256": "16a68e1ebc3eaeee5ad6b0eb04e6a63d7106357367c7068427bac03b57433362",
+        "role": "exception_scope"
+      }
+    ],
+    "apparent_interpretation": "Unresolved complaints are automatically escalated beyond sixty/ninety days.",
+    "counterinterpretation": "Do not conflate deadline with trigger, submission with receipt, or automatic escalation with a filed appeal. Implementing regulations and calendar details are not supplied.",
+    "resolution": "Conditional trigger result on elapsed-day convention; not assurance of actual transfer or availability of a statutory appeal.",
+    "expected": "AVAILABLE",
+    "adversarial_tags": [
+      "B",
+      "boundary",
+      "remedy_distinction"
+    ],
+    "annotation_status": "AI-assisted draft, source-read; not independently legally validated"
+  },
+  {
+    "case_id": "FOOD-04",
+    "bill_id": "BILL_001C92969089FEFC",
+    "kind": "real",
+    "remedy_type": "statutory_appeal",
+    "query_day": 91,
+    "question": "Qualifying complaint received day 0, unresolved day 91. Is an express appeal against silence in the amendment text?",
+    "actor": "Consumer complainant",
+    "authority": "State Commissioner / Food Authority",
+    "jurisdiction": "India; competent authority specified only as in the bill",
+    "eligibility": [],
+    "trigger": "See encoded event and clause evidence; no trigger invented when absent",
+    "exceptions": [],
+    "cross_references": [
+      "principal Act and other law excluded for express-amendment-only query"
+    ],
+    "continuation": "Hypothetical fact pattern; any ongoing unresolved condition remains true throughout projection; not a forecast of actual events.",
+    "scope": "Only express authorization in proposed operative amendment text, not consolidated principal Act",
+    "coverage": {
+      "reviewed": true,
+      "operative_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "note": "Reviewed all operative clauses for target; annexures/memoranda are not new operative law."
+    },
+    "facts": {},
+    "events": {
+      "receipt": {
+        "state": "range",
+        "lo": 0,
+        "hi": 0,
+        "optional": false
+      }
+    },
+    "rules": [],
+    "decision_deadline": {
+      "event": "receipt",
+      "offset": 60,
+      "relative": "within sixty days from receipt (proposed 23(7)(b)(iv))",
+      "evidence_ids": [
+        "2026-3-2128"
+      ]
+    },
+    "time_convention": {
+      "unit": "integer_elapsed_days",
+      "computable": true,
+      "conditional": true,
+      "description": "Illustrative elapsed-day grid: day 0 is receipt/submission as specified; within d ends at day d, beyond d begins on day d+1. No calendar-date inference; commencement and implementing regulations assumed operative only where stated."
+    },
+    "material_dependency": false,
+    "unresolved": [
+      "Full principal Act and external remedies not evaluated."
+    ],
+    "evidence": [
+      {
+        "id": "2026-3-1456",
+        "clause": "3 → proposed 23(7)(b)",
+        "pdf_page": 3,
+        "printed_page": "3",
+        "source_path": "data/pages/2026_p03.txt",
+        "start": 1456,
+        "end": 1650,
+        "quote": "creation of an online public portal under the Food Authority for submission, acknowledgment and tracking of complaints relating to mislabelling, misleading claims or incorrect nutritional grades",
+        "source_sha256": "16a68e1ebc3eaeee5ad6b0eb04e6a63d7106357367c7068427bac03b57433362",
+        "role": "scope"
+      },
+      {
+        "id": "2026-3-2128",
+        "clause": "3 → proposed 23(7)(b)(iv)",
+        "pdf_page": 3,
+        "printed_page": "3",
+        "source_path": "data/pages/2026_p03.txt",
+        "start": 2128,
+        "end": 2347,
+        "quote": "require that final action or closure of the complaint, including laboratory results and enforcement measures, be completed and uploaded within a period not exceeding sixty days from the date of receipt of the complaint;",
+        "source_sha256": "16a68e1ebc3eaeee5ad6b0eb04e6a63d7106357367c7068427bac03b57433362",
+        "role": "duty"
+      },
+      {
+        "id": "2026-3-2352",
+        "clause": "3 → proposed 23(7)(b)(v)",
+        "pdf_page": 3,
+        "printed_page": "3",
+        "source_path": "data/pages/2026_p03.txt",
+        "start": 2352,
+        "end": 2541,
+        "quote": "provide for automatic escalation of any unresolved complaint beyond sixty days to the State Commissioner of Food Safety, and beyond ninety days to the Food Authority for supervisory review;",
+        "source_sha256": "16a68e1ebc3eaeee5ad6b0eb04e6a63d7106357367c7068427bac03b57433362",
+        "role": "authorization"
+      },
+      {
+        "id": "2026-4-840",
+        "clause": "3 → proposed 23(8)",
+        "pdf_page": 4,
+        "printed_page": "4",
+        "source_path": "data/pages/2026_p04.txt",
+        "start": 840,
+        "end": 956,
+        "quote": "without prejudice to any other action that may be taken under this Act or any other law for the time being in force.",
+        "source_sha256": "c515b9bb24983899a331dcd78dc61aeb460720ccd81cd9f89393df846dd1c53b",
+        "role": "external_dependency"
+      }
+    ],
+    "apparent_interpretation": "Automatic escalation and supervisory review may appear equivalent to appeal.",
+    "counterinterpretation": "No appeal filing right or deemed refusal is stated; other action under principal Act is saved.",
+    "resolution": "No express statutory appeal in the proposed amendments; broader principal Act remedy not determined.",
+    "expected": "NO_EXPRESS_REMEDY",
+    "adversarial_tags": [
+      "B",
+      "remedy_distinction"
+    ],
+    "annotation_status": "AI-assisted draft, source-read; not independently legally validated"
+  },
+  {
+    "case_id": "FOOD-05",
+    "bill_id": "BILL_001C92969089FEFC",
+    "kind": "real",
+    "remedy_type": "advertising_complaint_escalation",
+    "query_day": 91,
+    "question": "Consumer files advertising-only complaint via proposed section 24 digital system. No response on day 91. Can the section 23 escalation timetable be applied?",
+    "actor": "Consumer complainant",
+    "authority": "Food Authority / Commissioner of Food Safety",
+    "jurisdiction": "India; competent authority specified only as in the bill",
+    "eligibility": [],
+    "trigger": "See encoded event and clause evidence; no trigger invented when absent",
+    "exceptions": [],
+    "cross_references": [
+      "proposed 23(7)(b), 24(7)–(9), 24(11)"
+    ],
+    "continuation": "Hypothetical fact pattern; any ongoing unresolved condition remains true throughout projection; not a forecast of actual events.",
+    "scope": "Express route in operative introduced text only",
+    "coverage": {
+      "reviewed": true,
+      "operative_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "note": "Reviewed all operative clauses for target; annexures/memoranda are not new operative law."
+    },
+    "facts": {},
+    "events": {},
+    "rules": [],
+    "decision_deadline": null,
+    "time_convention": {
+      "unit": "integer_elapsed_days",
+      "computable": true,
+      "conditional": true,
+      "description": "Illustrative elapsed-day grid: day 0 is receipt/submission as specified; within d ends at day d, beyond d begins on day d+1. No calendar-date inference; commencement and implementing regulations assumed operative only where stated."
+    },
+    "material_dependency": true,
+    "unresolved": [
+      "Section 24 regulations and principal Act unavailable; possible overlap needs facts."
+    ],
+    "evidence": [
+      {
+        "id": "2026-3-1456",
+        "clause": "3 → proposed 23(7)(b)",
+        "pdf_page": 3,
+        "printed_page": "3",
+        "source_path": "data/pages/2026_p03.txt",
+        "start": 1456,
+        "end": 1650,
+        "quote": "creation of an online public portal under the Food Authority for submission, acknowledgment and tracking of complaints relating to mislabelling, misleading claims or incorrect nutritional grades",
+        "source_sha256": "16a68e1ebc3eaeee5ad6b0eb04e6a63d7106357367c7068427bac03b57433362",
+        "role": "scope"
+      },
+      {
+        "id": "2026-3-2128",
+        "clause": "3 → proposed 23(7)(b)(iv)",
+        "pdf_page": 3,
+        "printed_page": "3",
+        "source_path": "data/pages/2026_p03.txt",
+        "start": 2128,
+        "end": 2347,
+        "quote": "require that final action or closure of the complaint, including laboratory results and enforcement measures, be completed and uploaded within a period not exceeding sixty days from the date of receipt of the complaint;",
+        "source_sha256": "16a68e1ebc3eaeee5ad6b0eb04e6a63d7106357367c7068427bac03b57433362",
+        "role": "duty"
+      },
+      {
+        "id": "2026-3-2352",
+        "clause": "3 → proposed 23(7)(b)(v)",
+        "pdf_page": 3,
+        "printed_page": "3",
+        "source_path": "data/pages/2026_p03.txt",
+        "start": 2352,
+        "end": 2541,
+        "quote": "provide for automatic escalation of any unresolved complaint beyond sixty days to the State Commissioner of Food Safety, and beyond ninety days to the Food Authority for supervisory review;",
+        "source_sha256": "16a68e1ebc3eaeee5ad6b0eb04e6a63d7106357367c7068427bac03b57433362",
+        "role": "authorization"
+      },
+      {
+        "id": "2026-5-1763",
+        "clause": "4 → proposed 24(7)",
+        "pdf_page": 5,
+        "printed_page": "5",
+        "source_path": "data/pages/2026_p05.txt",
+        "start": 1763,
+        "end": 1837,
+        "quote": "after giving the person concerned an opportunity of being heard, by order—",
+        "source_sha256": "4c745f277715de0c3dc9884fc50d66915774574b9e147942753483f5d79bf3aa",
+        "role": "prerequisite"
+      },
+      {
+        "id": "2026-5-2322",
+        "clause": "4 → proposed 24(8)",
+        "pdf_page": 5,
+        "printed_page": "5",
+        "source_path": "data/pages/2026_p05.txt",
+        "start": 2322,
+        "end": 2547,
+        "quote": "Digital Food Advertising Monitoring and Redressal System for real-time monitoring of electronic and social-media advertisements, receipt of consumer complaints, and publication of enforcement actions taken under this section.",
+        "source_sha256": "4c745f277715de0c3dc9884fc50d66915774574b9e147942753483f5d79bf3aa",
+        "role": "scope"
+      },
+      {
+        "id": "2026-5-2856",
+        "clause": "4 → proposed 24(9)",
+        "pdf_page": 5,
+        "printed_page": "5",
+        "source_path": "data/pages/2026_p05.txt",
+        "start": 2856,
+        "end": 2972,
+        "quote": "without prejudice to any other action that may be taken under this Act or any other law for the time being in force.",
+        "source_sha256": "4c745f277715de0c3dc9884fc50d66915774574b9e147942753483f5d79bf3aa",
+        "role": "external_dependency"
+      },
+      {
+        "id": "2026-6-777",
+        "clause": "4 → proposed 24(11)(c)",
+        "pdf_page": 6,
+        "printed_page": "6",
+        "source_path": "data/pages/2026_p06.txt",
+        "start": 777,
+        "end": 952,
+        "quote": "prescribe guidelines for corrective or counter- advertising, monitoring mechanisms, influencer disclosures and coordination with consumer-protection or self-regulatory bodies;",
+        "source_sha256": "6da468480aae6ee69b7b6276a7245fb2b716e9260c42f5f920a8f4e066f9359e",
+        "role": "external_dependency"
+      }
+    ],
+    "apparent_interpretation": "Both systems concern food consumer complaints and misleading claims.",
+    "counterinterpretation": "Section 23 portal is specifically for labelling, misleading claims or grades; section 24 has a separate system; no express timetable or cross-application of 23(7)(b).",
+    "resolution": "No supported transfer of clock; procedure and escalation for advertising-only complaint indeterminate from text.",
+    "expected": "INDETERMINATE",
+    "adversarial_tags": [
+      "F",
+      "wrong_clock"
+    ],
+    "annotation_status": "AI-assisted draft, source-read; not independently legally validated"
+  },
+  {
+    "case_id": "FOOD-06",
+    "bill_id": "BILL_001C92969089FEFC",
+    "kind": "real",
+    "remedy_type": "automatic_escalation_state",
+    "query_day": 61,
+    "question": "Qualifying portal complaint submitted on day 0, unresolved and no acknowledgement received by day 61; actual receipt date is not known. Is the State escalation trigger necessarily reached?",
+    "actor": "Consumer complainant",
+    "authority": "State Commissioner of Food Safety",
+    "jurisdiction": "India; competent authority specified only as in the bill",
+    "eligibility": [
+      "qualifying portal submission; implementation assumed; receipt not established; unresolved complaint if received"
+    ],
+    "trigger": "See encoded event and clause evidence; no trigger invented when absent",
+    "exceptions": [
+      "23(5) extended timelines concern operator compliance, not complaint escalation"
+    ],
+    "cross_references": [
+      "cl 3 substitutes s23; 23(7) regulations"
+    ],
+    "continuation": "Hypothetical fact pattern; any ongoing unresolved condition remains true throughout projection; not a forecast of actual events.",
+    "scope": "Express route in operative introduced text only",
+    "coverage": {
+      "reviewed": true,
+      "operative_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "note": "Reviewed all operative clauses for target; annexures/memoranda are not new operative law."
+    },
+    "facts": {
+      "qualifying_unresolved": true,
+      "implemented": true
+    },
+    "events": {
+      "receipt": {
+        "state": "range",
+        "lo": 0,
+        "hi": null,
+        "optional": true
+      }
+    },
+    "rules": [
+      {
+        "id": "escalation",
+        "event": "receipt",
+        "start_offset": 61,
+        "end_offset": null,
+        "guard": {
+          "qualifying_unresolved": true,
+          "implemented": true
+        },
+        "priority": 0,
+        "effect": "allow",
+        "evidence_ids": [
+          "2026-3-1456",
+          "2026-3-2128",
+          "2026-3-2352"
+        ]
+      }
+    ],
+    "decision_deadline": {
+      "event": "receipt",
+      "offset": 60,
+      "relative": "within sixty days from receipt (proposed 23(7)(b)(iv))",
+      "evidence_ids": [
+        "2026-3-2128"
+      ]
+    },
+    "time_convention": {
+      "unit": "integer_elapsed_days",
+      "computable": true,
+      "conditional": true,
+      "description": "Illustrative elapsed-day grid: day 0 is receipt/submission as specified; within d ends at day d, beyond d begins on day d+1. No calendar-date inference; commencement and implementing regulations assumed operative only where stated."
+    },
+    "material_dependency": false,
+    "unresolved": [
+      "Receipt date not established; hypothetical model permits delayed or absent receipt; this is not a claim that portal receipt ordinarily differs from submission. Actual implementation and counting convention also unresolved."
+    ],
+    "evidence": [
+      {
+        "id": "2026-1-465",
+        "clause": "1(2)",
+        "pdf_page": 1,
+        "printed_page": "1",
+        "source_path": "data/pages/2026_p01.txt",
+        "start": 465,
+        "end": 498,
+        "quote": "in the Official Gazette, appoint.",
+        "source_sha256": "d0fa712a9d3a7601bb84016a5780f278065fd804c6e1b10a5c89381a163ccaea",
+        "role": "commencement"
+      },
+      {
+        "id": "2026-3-1456",
+        "clause": "3 → proposed 23(7)(b)",
+        "pdf_page": 3,
+        "printed_page": "3",
+        "source_path": "data/pages/2026_p03.txt",
+        "start": 1456,
+        "end": 1650,
+        "quote": "creation of an online public portal under the Food Authority for submission, acknowledgment and tracking of complaints relating to mislabelling, misleading claims or incorrect nutritional grades",
+        "source_sha256": "16a68e1ebc3eaeee5ad6b0eb04e6a63d7106357367c7068427bac03b57433362",
+        "role": "scope"
+      },
+      {
+        "id": "2026-3-1669",
+        "clause": "3 → proposed 23(7)(b)(i)",
+        "pdf_page": 3,
+        "printed_page": "3",
+        "source_path": "data/pages/2026_p03.txt",
+        "start": 1669,
+        "end": 1797,
+        "quote": "automatically acknowledge receipt of every complaint within twenty-four hours of submission, assigning a unique tracking number;",
+        "source_sha256": "16a68e1ebc3eaeee5ad6b0eb04e6a63d7106357367c7068427bac03b57433362",
+        "role": "trigger"
+      },
+      {
+        "id": "2026-3-1890",
+        "clause": "3 → proposed 23(7)(b)(ii)–(iii)",
+        "pdf_page": 3,
+        "printed_page": "3",
+        "source_path": "data/pages/2026_p03.txt",
+        "start": 1890,
+        "end": 2084,
+        "quote": "within forty- eight hours of receipt for preliminary scrutiny; (iii) require the Designated Officer to cause an initial verification or inspection to be undertaken within fifteen days of receipt",
+        "source_sha256": "16a68e1ebc3eaeee5ad6b0eb04e6a63d7106357367c7068427bac03b57433362",
+        "role": "trigger"
+      },
+      {
+        "id": "2026-3-2128",
+        "clause": "3 → proposed 23(7)(b)(iv)",
+        "pdf_page": 3,
+        "printed_page": "3",
+        "source_path": "data/pages/2026_p03.txt",
+        "start": 2128,
+        "end": 2347,
+        "quote": "require that final action or closure of the complaint, including laboratory results and enforcement measures, be completed and uploaded within a period not exceeding sixty days from the date of receipt of the complaint;",
+        "source_sha256": "16a68e1ebc3eaeee5ad6b0eb04e6a63d7106357367c7068427bac03b57433362",
+        "role": "duty"
+      },
+      {
+        "id": "2026-3-2352",
+        "clause": "3 → proposed 23(7)(b)(v)",
+        "pdf_page": 3,
+        "printed_page": "3",
+        "source_path": "data/pages/2026_p03.txt",
+        "start": 2352,
+        "end": 2541,
+        "quote": "provide for automatic escalation of any unresolved complaint beyond sixty days to the State Commissioner of Food Safety, and beyond ninety days to the Food Authority for supervisory review;",
+        "source_sha256": "16a68e1ebc3eaeee5ad6b0eb04e6a63d7106357367c7068427bac03b57433362",
+        "role": "authorization"
+      },
+      {
+        "id": "2026-3-260",
+        "clause": "3 → proposed 23(5)",
+        "pdf_page": 3,
+        "printed_page": "3",
+        "source_path": "data/pages/2026_p03.txt",
+        "start": 260,
+        "end": 322,
+        "quote": "extended timelines for such classes of food business operators",
+        "source_sha256": "16a68e1ebc3eaeee5ad6b0eb04e6a63d7106357367c7068427bac03b57433362",
+        "role": "exception_scope"
+      }
+    ],
+    "apparent_interpretation": "Acknowledgement should occur within 24 hours, so escalation should follow 60 days after submission.",
+    "counterinterpretation": "The closure/escalation clock is tied to receipt; a duty to acknowledge is not proof of actual receipt or acknowledgement. Receipt may be delayed or not established.",
+    "resolution": "Indeterminate under the deliberately broad receipt-event envelope; no guaranteed elapsed-day escalation from submission. If actual receipt at submission is established, use FOOD-02.",
+    "expected": "INDETERMINATE",
+    "adversarial_tags": [
+      "unknown_trigger",
+      "boundary"
+    ],
+    "annotation_status": "AI-assisted draft, source-read; not independently legally validated"
+  }
+]
