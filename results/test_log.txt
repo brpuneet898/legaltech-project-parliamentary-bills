@@ -14,8 +14,17 @@ test_interval_against_exhaustive (test_solver.SolverTests.test_interval_against_
 test_material_dependency (test_solver.SolverTests.test_material_dependency) ... ok
 test_no_labels_used_by_solver (test_solver.SolverTests.test_no_labels_used_by_solver) ... ok
 test_quarantine_rejected (test_solver.SolverTests.test_quarantine_rejected) ... ok
+test_act_excluded (test_sprint2.Sprint2Tests.test_act_excluded) ... ok
+test_appeal_subset (test_sprint2.Sprint2Tests.test_appeal_subset) ... ok
+test_complete_draw (test_sprint2.Sprint2Tests.test_complete_draw) ... ok
+test_draw_reproducible_unique (test_sprint2.Sprint2Tests.test_draw_reproducible_unique) ... ok
+test_frame_does_not_include_missing_download (test_sprint2.Sprint2Tests.test_frame_does_not_include_missing_download) ... ok
+test_missing_is_not_negative (test_sprint2.Sprint2Tests.test_missing_is_not_negative) ... ok
+test_positive_without_clause_unresolved (test_sprint2.Sprint2Tests.test_positive_without_clause_unresolved) ... ok
+test_wilson_ten (test_sprint2.Sprint2Tests.test_wilson_ten) ... ok
+test_wilson_zero (test_sprint2.Sprint2Tests.test_wilson_zero) ... ok
 
 ----------------------------------------------------------------------
-Ran 16 tests in 0.048s
+Ran 25 tests in 0.108s
 
 OK

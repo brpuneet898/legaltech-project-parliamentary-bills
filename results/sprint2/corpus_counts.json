@@ -1,0 +1,16 @@
+{
+  "official_count_user_reported": 4733,
+  "raw_metadata_rows": 6061,
+  "unique_record_ids": 6061,
+  "nonempty_pdf_filenames": 4732,
+  "unique_nonempty_pdf_filenames": 4732,
+  "missing_pdf_filename": 1329,
+  "download_status": {
+    "downloaded": 4732,
+    "pending": 1323,
+    "": 6
+  },
+  "ambiguous_house_number_date_groups_among_pdf_records": 62,
+  "official_minus_pdf_filename_records": 1,
+  "identity_verified_population_size": null
+}
